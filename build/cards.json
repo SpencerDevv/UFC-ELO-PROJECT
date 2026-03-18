@@ -1,0 +1,4586 @@
+[
+  {
+    "fightCardID": 1,
+    "date": "March 11, 1994",
+    "fightCardName": "UFC 2: No Way Out",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 2,
+    "date": "September 09, 1994",
+    "fightCardName": "UFC 3: The American Dream",
+    "location": "Charlotte, North Carolina, USA"
+  },
+  {
+    "fightCardID": 3,
+    "date": "December 16, 1994",
+    "fightCardName": "UFC 4: Revenge of the Warriors",
+    "location": "Tulsa, Oklahoma, USA"
+  },
+  {
+    "fightCardID": 4,
+    "date": "April 07, 1995",
+    "fightCardName": "UFC 5: The Return of the Beast",
+    "location": "Charlotte, North Carolina, USA"
+  },
+  {
+    "fightCardID": 5,
+    "date": "July 14, 1995",
+    "fightCardName": "UFC 6: Clash of the Titans",
+    "location": "Casper, Wyoming, USA"
+  },
+  {
+    "fightCardID": 6,
+    "date": "September 08, 1995",
+    "fightCardName": "UFC 7: The Brawl in Buffalo",
+    "location": "Buffalo, New York, USA"
+  },
+  {
+    "fightCardID": 7,
+    "date": "December 16, 1995",
+    "fightCardName": "UFC - Ultimate Ultimate \u002795",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 8,
+    "date": "February 16, 1996",
+    "fightCardName": "UFC 8: David vs Goliath",
+    "location": "San Juan, Puerto Rico"
+  },
+  {
+    "fightCardID": 9,
+    "date": "May 17, 1996",
+    "fightCardName": "UFC 9: Motor City Madness",
+    "location": "Detroit, Michigan, USA"
+  },
+  {
+    "fightCardID": 10,
+    "date": "July 12, 1996",
+    "fightCardName": "UFC 10: The Tournament",
+    "location": "Birmingham, Alabama, USA"
+  },
+  {
+    "fightCardID": 11,
+    "date": "September 20, 1996",
+    "fightCardName": "UFC 11: The Proving Ground",
+    "location": "Augusta, Georgia, USA"
+  },
+  {
+    "fightCardID": 12,
+    "date": "December 07, 1996",
+    "fightCardName": "UFC - Ultimate Ultimate \u002796",
+    "location": "Birmingham, Alabama, USA"
+  },
+  {
+    "fightCardID": 13,
+    "date": "February 07, 1997",
+    "fightCardName": "UFC 12: Judgement Day",
+    "location": "Dothan, Alabama, USA"
+  },
+  {
+    "fightCardID": 14,
+    "date": "May 30, 1997",
+    "fightCardName": "UFC 13: The Ultimate Force",
+    "location": "Augusta, Georgia, USA"
+  },
+  {
+    "fightCardID": 15,
+    "date": "July 27, 1997",
+    "fightCardName": "UFC 14: Showdown",
+    "location": "Birmingham, Alabama, USA"
+  },
+  {
+    "fightCardID": 16,
+    "date": "October 17, 1997",
+    "fightCardName": "UFC 15: Collision Course",
+    "location": "Bay St. Louis, Mississippi, USA"
+  },
+  {
+    "fightCardID": 17,
+    "date": "December 21, 1997",
+    "fightCardName": "UFC - Ultimate Japan",
+    "location": "Yokohama, Kanagawa, Japan"
+  },
+  {
+    "fightCardID": 18,
+    "date": "March 13, 1998",
+    "fightCardName": "UFC 16: Battle in the Bayou",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 19,
+    "date": "May 15, 1998",
+    "fightCardName": "UFC 17: Redemption",
+    "location": "Mobile, Alabama, USA"
+  },
+  {
+    "fightCardID": 20,
+    "date": "October 16, 1998",
+    "fightCardName": "UFC - Ultimate Brazil",
+    "location": "Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 21,
+    "date": "January 08, 1999",
+    "fightCardName": "UFC 18: The Road to the Heavyweight Title",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 22,
+    "date": "March 05, 1999",
+    "fightCardName": "UFC 19: Ultimate Young Guns",
+    "location": "Bay St. Louis, Mississippi, USA"
+  },
+  {
+    "fightCardID": 23,
+    "date": "May 07, 1999",
+    "fightCardName": "UFC 20: Battle for the Gold",
+    "location": "Birmingham, Alabama, USA"
+  },
+  {
+    "fightCardID": 24,
+    "date": "July 16, 1999",
+    "fightCardName": "UFC 21: Return of the Champions",
+    "location": "Cedar Rapids, Iowa, USA"
+  },
+  {
+    "fightCardID": 25,
+    "date": "September 24, 1999",
+    "fightCardName": "UFC 22: Only One Can be Champion",
+    "location": "Lake Charles, Louisiana, USA"
+  },
+  {
+    "fightCardID": 26,
+    "date": "November 19, 1999",
+    "fightCardName": "UFC 23: Ultimate Japan 2",
+    "location": "Chiba, Japan"
+  },
+  {
+    "fightCardID": 27,
+    "date": "March 10, 2000",
+    "fightCardName": "UFC 24: First Defense",
+    "location": "Lake Charles, Louisiana, USA"
+  },
+  {
+    "fightCardID": 28,
+    "date": "April 14, 2000",
+    "fightCardName": "UFC 25: Ultimate Japan 3",
+    "location": "Tokyo, Japan"
+  },
+  {
+    "fightCardID": 29,
+    "date": "June 09, 2000",
+    "fightCardName": "UFC 26: Ultimate Field Of Dreams",
+    "location": "Cedar Rapids, Iowa, USA"
+  },
+  {
+    "fightCardID": 30,
+    "date": "September 22, 2000",
+    "fightCardName": "UFC 27: Ultimate Bad Boyz",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 31,
+    "date": "November 17, 2000",
+    "fightCardName": "UFC 28: High Stakes",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 32,
+    "date": "December 16, 2000",
+    "fightCardName": "UFC 29: Defense of the Belts",
+    "location": "Tokyo, Japan"
+  },
+  {
+    "fightCardID": 33,
+    "date": "February 23, 2001",
+    "fightCardName": "UFC 30: Battle on the Boardwalk",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 34,
+    "date": "May 04, 2001",
+    "fightCardName": "UFC 31: Locked and Loaded",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 35,
+    "date": "June 29, 2001",
+    "fightCardName": "UFC 32: Showdown in the Meadowlands",
+    "location": "East Rutherford, New Jersey, USA"
+  },
+  {
+    "fightCardID": 36,
+    "date": "September 28, 2001",
+    "fightCardName": "UFC 33: Victory in Vegas",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 37,
+    "date": "November 02, 2001",
+    "fightCardName": "UFC 34: High Voltage",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 38,
+    "date": "January 11, 2002",
+    "fightCardName": "UFC 35: Throwdown",
+    "location": "Uncasville, Connecticut, USA"
+  },
+  {
+    "fightCardID": 39,
+    "date": "March 22, 2002",
+    "fightCardName": "UFC 36: Worlds Collide",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 40,
+    "date": "May 10, 2002",
+    "fightCardName": "UFC 37: High Impact",
+    "location": "Bossier City, Louisiana, USA"
+  },
+  {
+    "fightCardID": 41,
+    "date": "June 22, 2002",
+    "fightCardName": "UFC 37.5: As Real As It Gets",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 42,
+    "date": "July 13, 2002",
+    "fightCardName": "UFC 38: Brawl at the Hall",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 43,
+    "date": "September 27, 2002",
+    "fightCardName": "UFC 39: The Warriors Return",
+    "location": "Uncasville, Connecticut, USA"
+  },
+  {
+    "fightCardID": 44,
+    "date": "November 22, 2002",
+    "fightCardName": "UFC 40: Vendetta",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 45,
+    "date": "February 28, 2003",
+    "fightCardName": "UFC 41: Onslaught",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 46,
+    "date": "April 25, 2003",
+    "fightCardName": "UFC 42: Sudden Impact",
+    "location": "Miami, Florida, USA"
+  },
+  {
+    "fightCardID": 47,
+    "date": "June 06, 2003",
+    "fightCardName": "UFC 43: Meltdown",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 48,
+    "date": "September 26, 2003",
+    "fightCardName": "UFC 44: Undisputed",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 49,
+    "date": "November 21, 2003",
+    "fightCardName": "UFC 45: Revolution",
+    "location": "Uncasville, Connecticut, USA"
+  },
+  {
+    "fightCardID": 50,
+    "date": "January 31, 2004",
+    "fightCardName": "UFC 46: Supernatural",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 51,
+    "date": "April 02, 2004",
+    "fightCardName": "UFC 47: It\u0027s On!",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 52,
+    "date": "June 19, 2004",
+    "fightCardName": "UFC 48: Payback",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 53,
+    "date": "August 21, 2004",
+    "fightCardName": "UFC 49: Unfinished Business",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 54,
+    "date": "October 22, 2004",
+    "fightCardName": "UFC 50: The War Of \u002704",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 55,
+    "date": "February 05, 2005",
+    "fightCardName": "UFC 51: Super Saturday",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 56,
+    "date": "April 09, 2005",
+    "fightCardName": "The Ultimate Fighter: Team Couture vs. Team Liddell Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 57,
+    "date": "April 16, 2005",
+    "fightCardName": "UFC 52: Couture vs Liddell 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 58,
+    "date": "June 04, 2005",
+    "fightCardName": "UFC 53: Heavy Hitters",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 59,
+    "date": "August 06, 2005",
+    "fightCardName": "UFC Fight Night 1",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 60,
+    "date": "August 20, 2005",
+    "fightCardName": "UFC 54: Boiling Point",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 61,
+    "date": "October 03, 2005",
+    "fightCardName": "UFC Fight Night 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 62,
+    "date": "October 07, 2005",
+    "fightCardName": "UFC 55: Fury",
+    "location": "Uncasville, Connecticut, USA"
+  },
+  {
+    "fightCardID": 63,
+    "date": "November 05, 2005",
+    "fightCardName": "The Ultimate Fighter: Team Hughes vs. Team Franklin Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 64,
+    "date": "November 19, 2005",
+    "fightCardName": "UFC 56: Full Force",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 65,
+    "date": "January 16, 2006",
+    "fightCardName": "UFC Fight Night 3",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 66,
+    "date": "February 04, 2006",
+    "fightCardName": "UFC 57: Liddell vs Couture 3",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 67,
+    "date": "March 04, 2006",
+    "fightCardName": "UFC 58: USA vs Canada",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 68,
+    "date": "April 06, 2006",
+    "fightCardName": "UFC Fight Night 4",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 69,
+    "date": "April 15, 2006",
+    "fightCardName": "UFC 59: Reality Check",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 70,
+    "date": "May 27, 2006",
+    "fightCardName": "UFC 60: Hughes vs Gracie",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 71,
+    "date": "June 24, 2006",
+    "fightCardName": "The Ultimate Fighter: Team Ortiz vs. Team Shamrock Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 72,
+    "date": "June 28, 2006",
+    "fightCardName": "UFC Fight Night 5",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 73,
+    "date": "July 08, 2006",
+    "fightCardName": "UFC 61: Bitter Rivals",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 74,
+    "date": "August 17, 2006",
+    "fightCardName": "UFC Fight Night 6",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 75,
+    "date": "August 26, 2006",
+    "fightCardName": "UFC 62: Liddell vs Sobral",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 76,
+    "date": "September 23, 2006",
+    "fightCardName": "UFC 63: Hughes vs Penn",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 77,
+    "date": "October 10, 2006",
+    "fightCardName": "Ortiz vs Shamrock 3: The Final Chapter",
+    "location": "Hollywood, Florida, USA"
+  },
+  {
+    "fightCardID": 78,
+    "date": "October 14, 2006",
+    "fightCardName": "UFC 64: Unstoppable",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 79,
+    "date": "November 11, 2006",
+    "fightCardName": "The Ultimate Fighter: The Comeback Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 80,
+    "date": "November 18, 2006",
+    "fightCardName": "UFC 65: Bad Intentions",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 81,
+    "date": "December 13, 2006",
+    "fightCardName": "UFC Fight Night: Sanchez vs Riggs",
+    "location": "San Diego, California, USA"
+  },
+  {
+    "fightCardID": 82,
+    "date": "December 30, 2006",
+    "fightCardName": "UFC 66: Liddell vs Ortiz 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 83,
+    "date": "January 25, 2007",
+    "fightCardName": "UFC Fight Night: Evans vs Salmon",
+    "location": "Hollywood, Florida, USA"
+  },
+  {
+    "fightCardID": 84,
+    "date": "February 03, 2007",
+    "fightCardName": "UFC 67: All or Nothing",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 85,
+    "date": "March 03, 2007",
+    "fightCardName": "UFC 68: The Uprising",
+    "location": "Columbus, Ohio, USA"
+  },
+  {
+    "fightCardID": 86,
+    "date": "April 05, 2007",
+    "fightCardName": "UFC Fight Night: Stevenson vs Guillard",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 87,
+    "date": "April 07, 2007",
+    "fightCardName": "UFC 69: Shootout",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 88,
+    "date": "April 21, 2007",
+    "fightCardName": "UFC 70: Nations Collide",
+    "location": "Manchester, England, United Kingdom"
+  },
+  {
+    "fightCardID": 89,
+    "date": "May 26, 2007",
+    "fightCardName": "UFC 71: Liddell vs Jackson",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 90,
+    "date": "June 12, 2007",
+    "fightCardName": "UFC Fight Night: Stout vs Fisher",
+    "location": "Hollywood, Florida, USA"
+  },
+  {
+    "fightCardID": 91,
+    "date": "June 16, 2007",
+    "fightCardName": "UFC 72: Victory",
+    "location": "Belfast, Northern Ireland, United Kingdom"
+  },
+  {
+    "fightCardID": 92,
+    "date": "June 23, 2007",
+    "fightCardName": "The Ultimate Fighter: Team Pulver vs. Team Penn Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 93,
+    "date": "July 07, 2007",
+    "fightCardName": "UFC 73: Stacked",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 94,
+    "date": "August 25, 2007",
+    "fightCardName": "UFC 74: Respect",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 95,
+    "date": "September 08, 2007",
+    "fightCardName": "UFC 75: Champion vs Champion",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 96,
+    "date": "September 19, 2007",
+    "fightCardName": "UFC Fight Night: Thomas vs Florian",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 97,
+    "date": "September 22, 2007",
+    "fightCardName": "UFC 76: Knockout",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 98,
+    "date": "October 20, 2007",
+    "fightCardName": "UFC 77: Hostile Territory",
+    "location": "Cincinnati, Ohio, USA"
+  },
+  {
+    "fightCardID": 99,
+    "date": "November 17, 2007",
+    "fightCardName": "UFC 78: Validation",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 100,
+    "date": "December 08, 2007",
+    "fightCardName": "The Ultimate Fighter: Team Hughes vs. Team Serra Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 101,
+    "date": "December 29, 2007",
+    "fightCardName": "UFC 79: Nemesis",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 102,
+    "date": "January 19, 2008",
+    "fightCardName": "UFC 80: Rapid Fire",
+    "location": "Newcastle, England, United Kingdom"
+  },
+  {
+    "fightCardID": 103,
+    "date": "January 23, 2008",
+    "fightCardName": "UFC Fight Night: Swick vs Burkman",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 104,
+    "date": "February 02, 2008",
+    "fightCardName": "UFC 81: Breaking Point",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 105,
+    "date": "March 01, 2008",
+    "fightCardName": "UFC 82: Pride of a Champion",
+    "location": "Columbus, Ohio, USA"
+  },
+  {
+    "fightCardID": 106,
+    "date": "April 02, 2008",
+    "fightCardName": "UFC Fight Night: Florian vs Lauzon",
+    "location": "Broomfield, Colorado, USA"
+  },
+  {
+    "fightCardID": 107,
+    "date": "April 19, 2008",
+    "fightCardName": "UFC 83: Serra vs St-Pierre 2",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 108,
+    "date": "May 24, 2008",
+    "fightCardName": "UFC 84: Ill Will",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 109,
+    "date": "June 07, 2008",
+    "fightCardName": "UFC 85: Bedlam",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 110,
+    "date": "June 21, 2008",
+    "fightCardName": "The Ultimate Fighter: Team Rampage vs Team Forrest Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 111,
+    "date": "July 05, 2008",
+    "fightCardName": "UFC 86: Jackson vs Griffin",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 112,
+    "date": "July 19, 2008",
+    "fightCardName": "UFC: Silva vs Irvin",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 113,
+    "date": "August 09, 2008",
+    "fightCardName": "UFC 87: Seek And Destroy",
+    "location": "Minneapolis, Minnesota, USA"
+  },
+  {
+    "fightCardID": 114,
+    "date": "September 06, 2008",
+    "fightCardName": "UFC 88: Breakthrough",
+    "location": "Atlanta, Georgia, USA"
+  },
+  {
+    "fightCardID": 115,
+    "date": "September 17, 2008",
+    "fightCardName": "UFC Fight Night: Diaz vs Neer",
+    "location": "Omaha, Nebraska, USA"
+  },
+  {
+    "fightCardID": 116,
+    "date": "October 18, 2008",
+    "fightCardName": "UFC 89: Bisping vs Leben",
+    "location": "Birmingham, England, United Kingdom"
+  },
+  {
+    "fightCardID": 117,
+    "date": "October 25, 2008",
+    "fightCardName": "UFC 90: Silva vs Cote",
+    "location": "Rosemont, Illinois, USA"
+  },
+  {
+    "fightCardID": 118,
+    "date": "November 15, 2008",
+    "fightCardName": "UFC 91: Couture vs Lesnar",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 119,
+    "date": "December 10, 2008",
+    "fightCardName": "UFC Fight Night - Fight for the Troops",
+    "location": "Fayetteville, North Carolina, USA"
+  },
+  {
+    "fightCardID": 120,
+    "date": "December 13, 2008",
+    "fightCardName": "The Ultimate Fighter: Team Nogueira vs. Team Mir Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 121,
+    "date": "December 27, 2008",
+    "fightCardName": "UFC 92: The Ultimate 2008",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 122,
+    "date": "January 17, 2009",
+    "fightCardName": "UFC 93: Franklin vs Henderson",
+    "location": "Dublin, Leinster, Ireland"
+  },
+  {
+    "fightCardID": 123,
+    "date": "January 31, 2009",
+    "fightCardName": "UFC 94: St-Pierre vs Penn 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 124,
+    "date": "February 07, 2009",
+    "fightCardName": "UFC Fight Night: Lauzon vs Stephens",
+    "location": "Tampa, Florida, USA"
+  },
+  {
+    "fightCardID": 125,
+    "date": "February 21, 2009",
+    "fightCardName": "UFC 95: Sanchez vs Stevenson",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 126,
+    "date": "March 07, 2009",
+    "fightCardName": "UFC 96: Jackson vs Jardine",
+    "location": "Columbus, Ohio, USA"
+  },
+  {
+    "fightCardID": 127,
+    "date": "April 01, 2009",
+    "fightCardName": "UFC Fight Night: Condit vs Kampmann",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 128,
+    "date": "April 18, 2009",
+    "fightCardName": "UFC 97: Redemption",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 129,
+    "date": "May 23, 2009",
+    "fightCardName": "UFC 98: Evans vs Machida",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 130,
+    "date": "June 13, 2009",
+    "fightCardName": "UFC 99: The Comeback",
+    "location": "Cologne, North Rhine-Westphalia, Germany"
+  },
+  {
+    "fightCardID": 131,
+    "date": "June 20, 2009",
+    "fightCardName": "The Ultimate Fighter: United States vs. United Kingdom Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 132,
+    "date": "July 11, 2009",
+    "fightCardName": "UFC 100",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 133,
+    "date": "August 08, 2009",
+    "fightCardName": "UFC 101: Declaration",
+    "location": "Philadelphia, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 134,
+    "date": "August 29, 2009",
+    "fightCardName": "UFC 102: Couture vs Nogueira",
+    "location": "Portland, Oregon, USA"
+  },
+  {
+    "fightCardID": 135,
+    "date": "September 16, 2009",
+    "fightCardName": "UFC Fight Night: Diaz vs Guillard",
+    "location": "Oklahoma City, Oklahoma, USA"
+  },
+  {
+    "fightCardID": 136,
+    "date": "September 19, 2009",
+    "fightCardName": "UFC 103: Franklin vs Belfort",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 137,
+    "date": "October 24, 2009",
+    "fightCardName": "UFC 104: Machida vs Shogun",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 138,
+    "date": "November 14, 2009",
+    "fightCardName": "UFC 105: Couture vs Vera",
+    "location": "Manchester, England, United Kingdom"
+  },
+  {
+    "fightCardID": 139,
+    "date": "November 21, 2009",
+    "fightCardName": "UFC 106: Ortiz vs Griffin 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 140,
+    "date": "December 05, 2009",
+    "fightCardName": "The Ultimate Fighter: Heavyweights Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 141,
+    "date": "December 12, 2009",
+    "fightCardName": "UFC 107: Penn vs Sanchez",
+    "location": "Memphis, Tennessee, USA"
+  },
+  {
+    "fightCardID": 142,
+    "date": "January 02, 2010",
+    "fightCardName": "UFC 108: Evans vs Silva",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 143,
+    "date": "January 11, 2010",
+    "fightCardName": "UFC Fight Night: Maynard vs Diaz",
+    "location": "Fairfax, Virginia, USA"
+  },
+  {
+    "fightCardID": 144,
+    "date": "February 06, 2010",
+    "fightCardName": "UFC 109: Relentless",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 145,
+    "date": "February 20, 2010",
+    "fightCardName": "UFC 110: Nogueira vs Velasquez",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 146,
+    "date": "March 21, 2010",
+    "fightCardName": "UFC Live: Vera vs Jones",
+    "location": "Broomfield, Colorado, USA"
+  },
+  {
+    "fightCardID": 147,
+    "date": "March 27, 2010",
+    "fightCardName": "UFC 111: St-Pierre vs Hardy",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 148,
+    "date": "March 31, 2010",
+    "fightCardName": "UFC Fight Night: Florian vs Gomi",
+    "location": "Charlotte, North Carolina, USA"
+  },
+  {
+    "fightCardID": 149,
+    "date": "April 10, 2010",
+    "fightCardName": "UFC 112: Invincible",
+    "location": "Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 150,
+    "date": "May 08, 2010",
+    "fightCardName": "UFC 113: Machida vs Shogun 2",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 151,
+    "date": "May 29, 2010",
+    "fightCardName": "UFC 114: Rampage vs Evans",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 152,
+    "date": "June 12, 2010",
+    "fightCardName": "UFC 115: Liddell vs Franklin",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 153,
+    "date": "June 19, 2010",
+    "fightCardName": "The Ultimate Fighter: Team Liddell vs Team Ortiz Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 154,
+    "date": "July 03, 2010",
+    "fightCardName": "UFC 116: Lesnar vs Carwin",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 155,
+    "date": "August 01, 2010",
+    "fightCardName": "UFC Live: Jones vs Matyushenko",
+    "location": "San Diego, California, USA"
+  },
+  {
+    "fightCardID": 156,
+    "date": "August 07, 2010",
+    "fightCardName": "UFC 117: Silva vs Sonnen",
+    "location": "Oakland, California, USA"
+  },
+  {
+    "fightCardID": 157,
+    "date": "August 28, 2010",
+    "fightCardName": "UFC 118: Edgar vs Penn 2",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 158,
+    "date": "September 15, 2010",
+    "fightCardName": "UFC Fight Night: Marquardt vs Palhares",
+    "location": "Austin, Texas, USA"
+  },
+  {
+    "fightCardID": 159,
+    "date": "September 25, 2010",
+    "fightCardName": "UFC 119: Mir vs Cro Cop",
+    "location": "Indianapolis, Indiana, USA"
+  },
+  {
+    "fightCardID": 160,
+    "date": "October 16, 2010",
+    "fightCardName": "UFC 120: Bisping vs Akiyama",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 161,
+    "date": "October 23, 2010",
+    "fightCardName": "UFC 121: Lesnar vs Velasquez",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 162,
+    "date": "November 13, 2010",
+    "fightCardName": "UFC 122: Marquardt vs Okami",
+    "location": "Oberhausen, North Rhine-Westphalia, Germany"
+  },
+  {
+    "fightCardID": 163,
+    "date": "November 20, 2010",
+    "fightCardName": "UFC 123: Rampage vs Machida",
+    "location": "Auburn Hills, Michigan, USA"
+  },
+  {
+    "fightCardID": 164,
+    "date": "December 04, 2010",
+    "fightCardName": "The Ultimate Fighter: Team GSP vs Team Koscheck Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 165,
+    "date": "December 11, 2010",
+    "fightCardName": "UFC 124: St-Pierre vs Koscheck 2",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 166,
+    "date": "January 01, 2011",
+    "fightCardName": "UFC 125: Resolution",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 167,
+    "date": "January 22, 2011",
+    "fightCardName": "UFC Fight Night: Fight for the Troops 2",
+    "location": "Killeen, Texas, USA"
+  },
+  {
+    "fightCardID": 168,
+    "date": "February 05, 2011",
+    "fightCardName": "UFC 126: Silva vs Belfort",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 169,
+    "date": "February 26, 2011",
+    "fightCardName": "UFC 127: Penn vs Fitch",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 170,
+    "date": "March 03, 2011",
+    "fightCardName": "UFC Live: Sanchez vs Kampmann",
+    "location": "Louisville, Kentucky, USA"
+  },
+  {
+    "fightCardID": 171,
+    "date": "March 19, 2011",
+    "fightCardName": "UFC 128: Shogun vs Jones",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 172,
+    "date": "March 26, 2011",
+    "fightCardName": "UFC Fight Night: Nogueira vs Davis",
+    "location": "Seattle, Washington, USA"
+  },
+  {
+    "fightCardID": 173,
+    "date": "April 30, 2011",
+    "fightCardName": "UFC 129: St-Pierre vs Shields",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 174,
+    "date": "May 28, 2011",
+    "fightCardName": "UFC 130: Rampage vs Hamill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 175,
+    "date": "June 04, 2011",
+    "fightCardName": "The Ultimate Fighter: Team Lesnar vs Team dos Santos Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 176,
+    "date": "June 11, 2011",
+    "fightCardName": "UFC 131: Dos Santos vs Carwin",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 177,
+    "date": "June 26, 2011",
+    "fightCardName": "UFC Live: Kongo vs Barry",
+    "location": "Pittsburgh, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 178,
+    "date": "July 02, 2011",
+    "fightCardName": "UFC 132: Cruz vs Faber",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 179,
+    "date": "August 06, 2011",
+    "fightCardName": "UFC 133: Evans vs Ortiz 2",
+    "location": "Philadelphia, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 180,
+    "date": "August 14, 2011",
+    "fightCardName": "UFC Live: Hardy vs Lytle",
+    "location": "Milwaukee, Wisconsin, USA"
+  },
+  {
+    "fightCardID": 181,
+    "date": "August 27, 2011",
+    "fightCardName": "UFC 134: Silva vs Okami",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 182,
+    "date": "September 17, 2011",
+    "fightCardName": "UFC Fight Night: Shields vs Ellenberger",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 183,
+    "date": "September 24, 2011",
+    "fightCardName": "UFC 135: Jones vs Rampage",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 184,
+    "date": "October 01, 2011",
+    "fightCardName": "UFC Live: Cruz vs Johnson",
+    "location": "Washington, DC, USA"
+  },
+  {
+    "fightCardID": 185,
+    "date": "October 08, 2011",
+    "fightCardName": "UFC 136: Edgar vs Maynard 3",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 186,
+    "date": "October 29, 2011",
+    "fightCardName": "UFC 137: Penn vs Diaz",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 187,
+    "date": "November 05, 2011",
+    "fightCardName": "UFC 138: Leben vs Munoz",
+    "location": "Birmingham, England, United Kingdom"
+  },
+  {
+    "fightCardID": 188,
+    "date": "November 12, 2011",
+    "fightCardName": "UFC on FOX: Velasquez vs Dos Santos",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 189,
+    "date": "November 19, 2011",
+    "fightCardName": "UFC 139: Shogun vs Henderson",
+    "location": "San Jose, California, USA"
+  },
+  {
+    "fightCardID": 190,
+    "date": "December 03, 2011",
+    "fightCardName": "The Ultimate Fighter: Team Bisping vs Team Miller Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 191,
+    "date": "December 10, 2011",
+    "fightCardName": "UFC 140: Jones vs Machida",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 192,
+    "date": "December 30, 2011",
+    "fightCardName": "UFC 141: Lesnar vs Overeem",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 193,
+    "date": "January 14, 2012",
+    "fightCardName": "UFC 142: Aldo vs Mendes",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 194,
+    "date": "January 20, 2012",
+    "fightCardName": "UFC on FX: Guillard vs Miller",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 195,
+    "date": "January 28, 2012",
+    "fightCardName": "UFC on FOX: Evans vs Davis",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 196,
+    "date": "February 04, 2012",
+    "fightCardName": "UFC 143: Diaz vs Condit",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 197,
+    "date": "February 15, 2012",
+    "fightCardName": "UFC on FUEL TV: Sanchez vs Ellenberger",
+    "location": "Omaha, Nebraska, USA"
+  },
+  {
+    "fightCardID": 198,
+    "date": "February 25, 2012",
+    "fightCardName": "UFC 144: Edgar vs Henderson",
+    "location": "Saitama, Japan"
+  },
+  {
+    "fightCardID": 199,
+    "date": "March 02, 2012",
+    "fightCardName": "UFC on FX: Alves vs Kampmann",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 200,
+    "date": "April 14, 2012",
+    "fightCardName": "UFC on FUEL TV: Gustafsson vs Silva",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 201,
+    "date": "April 21, 2012",
+    "fightCardName": "UFC 145: Jones vs Evans",
+    "location": "Atlanta, Georgia, USA"
+  },
+  {
+    "fightCardID": 202,
+    "date": "May 05, 2012",
+    "fightCardName": "UFC on FOX: Diaz vs Miller",
+    "location": "East Rutherford, New Jersey, USA"
+  },
+  {
+    "fightCardID": 203,
+    "date": "May 15, 2012",
+    "fightCardName": "UFC on FUEL TV: Korean Zombie vs Poirier",
+    "location": "Fairfax, Virginia, USA"
+  },
+  {
+    "fightCardID": 204,
+    "date": "May 26, 2012",
+    "fightCardName": "UFC 146: Dos Santos vs Mir",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 205,
+    "date": "June 01, 2012",
+    "fightCardName": "The Ultimate Fighter: Live Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 206,
+    "date": "June 08, 2012",
+    "fightCardName": "UFC on FX: Johnson vs McCall",
+    "location": "Sunrise, Florida, USA"
+  },
+  {
+    "fightCardID": 207,
+    "date": "June 22, 2012",
+    "fightCardName": "UFC on FX: Maynard vs Guida",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 208,
+    "date": "June 23, 2012",
+    "fightCardName": "UFC 147: Silva vs Franklin 2",
+    "location": "Belo Horizonte, Minas Gerais, Brazil"
+  },
+  {
+    "fightCardID": 209,
+    "date": "July 07, 2012",
+    "fightCardName": "UFC 148: Silva vs Sonnen 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 210,
+    "date": "July 11, 2012",
+    "fightCardName": "UFC on FUEL TV: Munoz vs Weidman",
+    "location": "San Jose, California, USA"
+  },
+  {
+    "fightCardID": 211,
+    "date": "July 21, 2012",
+    "fightCardName": "UFC 149: Faber vs Barao",
+    "location": "Calgary, Alberta, Canada"
+  },
+  {
+    "fightCardID": 212,
+    "date": "August 04, 2012",
+    "fightCardName": "UFC on FOX: Shogun vs Vera",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 213,
+    "date": "August 11, 2012",
+    "fightCardName": "UFC 150: Henderson vs Edgar II",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 214,
+    "date": "September 22, 2012",
+    "fightCardName": "UFC 152: Jones vs Belfort",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 215,
+    "date": "September 29, 2012",
+    "fightCardName": "UFC on FUEL TV: Struve vs Miocic",
+    "location": "Nottingham, England, United Kingdom"
+  },
+  {
+    "fightCardID": 216,
+    "date": "October 05, 2012",
+    "fightCardName": "UFC on FX: Browne vs Bigfoot",
+    "location": "Minneapolis, Minnesota, USA"
+  },
+  {
+    "fightCardID": 217,
+    "date": "October 13, 2012",
+    "fightCardName": "UFC 153: Silva vs Bonnar",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 218,
+    "date": "November 10, 2012",
+    "fightCardName": "UFC Macao: Franklin vs Le",
+    "location": "Macau, China"
+  },
+  {
+    "fightCardID": 219,
+    "date": "November 17, 2012",
+    "fightCardName": "UFC 154: St-Pierre vs Condit",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 220,
+    "date": "December 08, 2012",
+    "fightCardName": "UFC on FOX: Henderson vs Diaz",
+    "location": "Seattle, Washington, USA"
+  },
+  {
+    "fightCardID": 221,
+    "date": "December 14, 2012",
+    "fightCardName": "UFC on FX: Sotiropoulos vs Pearson",
+    "location": "Gold Coast, Queensland, Australia"
+  },
+  {
+    "fightCardID": 222,
+    "date": "December 15, 2012",
+    "fightCardName": "The Ultimate Fighter: Team Carwin vs. Team Nelson Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 223,
+    "date": "December 29, 2012",
+    "fightCardName": "UFC 155: Dos Santos vs Velasquez II",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 224,
+    "date": "January 19, 2013",
+    "fightCardName": "UFC on FX: Belfort vs Bisping",
+    "location": "Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 225,
+    "date": "January 26, 2013",
+    "fightCardName": "UFC on FOX: Johnson vs Dodson",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 226,
+    "date": "February 02, 2013",
+    "fightCardName": "UFC 156: Aldo vs Edgar",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 227,
+    "date": "February 16, 2013",
+    "fightCardName": "UFC on FUEL TV: Barao vs McDonald",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 228,
+    "date": "February 23, 2013",
+    "fightCardName": "UFC 157: Rousey vs Carmouche",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 229,
+    "date": "March 02, 2013",
+    "fightCardName": "UFC on FUEL TV: Silva vs. Stann",
+    "location": "Saitama, Japan"
+  },
+  {
+    "fightCardID": 230,
+    "date": "March 16, 2013",
+    "fightCardName": "UFC 158: St-Pierre vs Diaz",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 231,
+    "date": "April 06, 2013",
+    "fightCardName": "UFC on FUEL TV: Mousasi vs Latifi",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 232,
+    "date": "April 13, 2013",
+    "fightCardName": "The Ultimate Fighter: Team Jones vs. Team Sonnen Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 233,
+    "date": "April 20, 2013",
+    "fightCardName": "UFC on FOX: Henderson vs Melendez",
+    "location": "San Jose, California, USA"
+  },
+  {
+    "fightCardID": 234,
+    "date": "April 27, 2013",
+    "fightCardName": "UFC 159: Jones vs Sonnen",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 235,
+    "date": "May 18, 2013",
+    "fightCardName": "UFC on FX: Belfort vs. Rockhold",
+    "location": "Jaragua do Sul, Santa Catarina, Brazil"
+  },
+  {
+    "fightCardID": 236,
+    "date": "May 25, 2013",
+    "fightCardName": "UFC 160: Velasquez vs Silva 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 237,
+    "date": "June 08, 2013",
+    "fightCardName": "UFC on FUEL TV: Nogueira vs. Werdum",
+    "location": "Fortaleza, Ceara, Brazil"
+  },
+  {
+    "fightCardID": 238,
+    "date": "June 15, 2013",
+    "fightCardName": "UFC 161: Evans vs Henderson",
+    "location": "Winnipeg, Manitoba, Canada"
+  },
+  {
+    "fightCardID": 239,
+    "date": "July 06, 2013",
+    "fightCardName": "UFC 162: Silva vs Weidman",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 240,
+    "date": "July 27, 2013",
+    "fightCardName": "UFC on FOX: Johnson vs Moraga",
+    "location": "Seattle, Washington, USA"
+  },
+  {
+    "fightCardID": 241,
+    "date": "August 03, 2013",
+    "fightCardName": "UFC 163: Aldo vs Jung",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 242,
+    "date": "August 17, 2013",
+    "fightCardName": "UFC Fight Night: Shogun vs Sonnen",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 243,
+    "date": "August 28, 2013",
+    "fightCardName": "UFC Fight Night: Condit vs Kampmann 2",
+    "location": "Indianapolis, Indiana, USA"
+  },
+  {
+    "fightCardID": 244,
+    "date": "August 31, 2013",
+    "fightCardName": "UFC 164: Henderson vs Pettis 2",
+    "location": "Milwaukee, Wisconsin, USA"
+  },
+  {
+    "fightCardID": 245,
+    "date": "September 04, 2013",
+    "fightCardName": "UFC Fight Night: Teixeira vs Bader",
+    "location": "Belo Horizonte, Minas Gerais, Brazil"
+  },
+  {
+    "fightCardID": 246,
+    "date": "September 21, 2013",
+    "fightCardName": "UFC 165: Jones vs Gustafsson",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 247,
+    "date": "October 09, 2013",
+    "fightCardName": "UFC Fight Night: Maia vs Shields",
+    "location": "Barueri, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 248,
+    "date": "October 19, 2013",
+    "fightCardName": "UFC 166: Velasquez vs Dos Santos 3",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 249,
+    "date": "October 26, 2013",
+    "fightCardName": "UFC Fight Night: Machida vs Munoz",
+    "location": "Manchester, England, United Kingdom"
+  },
+  {
+    "fightCardID": 250,
+    "date": "November 06, 2013",
+    "fightCardName": "UFC Fight Night: Fight for the Troops 3",
+    "location": "Fort Campbell, Kentucky, USA"
+  },
+  {
+    "fightCardID": 251,
+    "date": "November 09, 2013",
+    "fightCardName": "UFC Fight Night: Belfort vs Henderson 2",
+    "location": "Goiania, Goias, Brazil"
+  },
+  {
+    "fightCardID": 252,
+    "date": "November 16, 2013",
+    "fightCardName": "UFC 167: St-Pierre vs Hendricks",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 253,
+    "date": "November 30, 2013",
+    "fightCardName": "The Ultimate Fighter: Team Rousey vs. Team Tate Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 254,
+    "date": "December 06, 2013",
+    "fightCardName": "UFC Fight Night: Hunt vs Bigfoot",
+    "location": "Brisbane, Queensland, Australia"
+  },
+  {
+    "fightCardID": 255,
+    "date": "December 14, 2013",
+    "fightCardName": "UFC on FOX: Johnson vs. Benavidez 2",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 256,
+    "date": "December 28, 2013",
+    "fightCardName": "UFC 168: Weidman vs Silva 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 257,
+    "date": "January 04, 2014",
+    "fightCardName": "UFC Fight Night: Saffiedine vs Lim",
+    "location": "Singapore, Singapore"
+  },
+  {
+    "fightCardID": 258,
+    "date": "January 15, 2014",
+    "fightCardName": "UFC Fight Night: Rockhold vs Philippou",
+    "location": "Duluth, Georgia, USA"
+  },
+  {
+    "fightCardID": 259,
+    "date": "January 25, 2014",
+    "fightCardName": "UFC on FOX: Henderson vs Thomson",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 260,
+    "date": "February 01, 2014",
+    "fightCardName": "UFC 169: Barao vs Faber 2",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 261,
+    "date": "February 15, 2014",
+    "fightCardName": "UFC Fight Night: Machida vs Mousasi",
+    "location": "Jaragua do Sul, Santa Catarina, Brazil"
+  },
+  {
+    "fightCardID": 262,
+    "date": "February 22, 2014",
+    "fightCardName": "UFC 170: Rousey vs McMann",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 263,
+    "date": "March 01, 2014",
+    "fightCardName": "UFC Fight Night: Kim vs Hathaway",
+    "location": "Macau, China"
+  },
+  {
+    "fightCardID": 264,
+    "date": "March 08, 2014",
+    "fightCardName": "UFC Fight Night: Gustafsson vs Manuwa",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 265,
+    "date": "March 15, 2014",
+    "fightCardName": "UFC 171: Hendricks vs Lawler",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 266,
+    "date": "March 23, 2014",
+    "fightCardName": "UFC Fight Night: Shogun vs Henderson 2",
+    "location": "Natal, Rio Grande do Norte, Brazil"
+  },
+  {
+    "fightCardID": 267,
+    "date": "April 11, 2014",
+    "fightCardName": "UFC Fight Night: Minotauro vs Nelson",
+    "location": "Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 268,
+    "date": "April 16, 2014",
+    "fightCardName": "UFC Fight Night: Bisping vs Kennedy",
+    "location": "Quebec City, Quebec, Canada"
+  },
+  {
+    "fightCardID": 269,
+    "date": "April 19, 2014",
+    "fightCardName": "UFC on FOX: Werdum vs Browne",
+    "location": "Orlando, Florida, USA"
+  },
+  {
+    "fightCardID": 270,
+    "date": "April 26, 2014",
+    "fightCardName": "UFC 172: Jones vs Teixeira",
+    "location": "Baltimore, Maryland, USA"
+  },
+  {
+    "fightCardID": 271,
+    "date": "May 10, 2014",
+    "fightCardName": "UFC Fight Night: Brown vs Silva",
+    "location": "Cincinnati, Ohio, USA"
+  },
+  {
+    "fightCardID": 272,
+    "date": "May 24, 2014",
+    "fightCardName": "UFC 173: Barao vs Dillashaw",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 273,
+    "date": "May 31, 2014",
+    "fightCardName": "UFC Fight Night: Munoz vs Mousasi",
+    "location": "Berlin, Germany"
+  },
+  {
+    "fightCardID": 274,
+    "date": "May 31, 2014",
+    "fightCardName": "UFC Fight Night: Miocic vs Maldonado",
+    "location": "Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 275,
+    "date": "June 07, 2014",
+    "fightCardName": "UFC Fight Night: Henderson vs Khabilov",
+    "location": "Albuquerque, New Mexico, USA"
+  },
+  {
+    "fightCardID": 276,
+    "date": "June 14, 2014",
+    "fightCardName": "UFC 174: Johnson vs Bagautinov",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 277,
+    "date": "June 28, 2014",
+    "fightCardName": "UFC Fight Night: Te Huna vs Marquardt",
+    "location": "Auckland, New Zealand"
+  },
+  {
+    "fightCardID": 278,
+    "date": "June 28, 2014",
+    "fightCardName": "UFC Fight Night: Swanson vs Stephens",
+    "location": "San Antonio, Texas, USA"
+  },
+  {
+    "fightCardID": 279,
+    "date": "July 05, 2014",
+    "fightCardName": "UFC 175: Weidman vs Machida",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 280,
+    "date": "July 06, 2014",
+    "fightCardName": "The Ultimate Fighter: Team Edgar vs. Team Penn Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 281,
+    "date": "July 16, 2014",
+    "fightCardName": "UFC Fight Night: Cowboy vs Miller",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 282,
+    "date": "July 19, 2014",
+    "fightCardName": "UFC Fight Night: McGregor vs Brandao",
+    "location": "Dublin, Leinster, Ireland"
+  },
+  {
+    "fightCardID": 283,
+    "date": "July 26, 2014",
+    "fightCardName": "UFC on FOX: Lawler vs Brown",
+    "location": "San Jose, California, USA"
+  },
+  {
+    "fightCardID": 284,
+    "date": "August 16, 2014",
+    "fightCardName": "UFC Fight Night: Bader vs Saint Preux",
+    "location": "Bangor, Maine, USA"
+  },
+  {
+    "fightCardID": 285,
+    "date": "August 23, 2014",
+    "fightCardName": "UFC Fight Night: Bisping vs Le",
+    "location": "Macau, China"
+  },
+  {
+    "fightCardID": 286,
+    "date": "August 23, 2014",
+    "fightCardName": "UFC Fight Night: Henderson vs Dos Anjos",
+    "location": "Tulsa, Oklahoma, USA"
+  },
+  {
+    "fightCardID": 287,
+    "date": "August 30, 2014",
+    "fightCardName": "UFC 177: Dillashaw vs Soto",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 288,
+    "date": "September 05, 2014",
+    "fightCardName": "UFC Fight Night: Jacare vs Mousasi",
+    "location": "Ledyard, Connecticut, USA"
+  },
+  {
+    "fightCardID": 289,
+    "date": "September 13, 2014",
+    "fightCardName": "UFC Fight Night: Bigfoot vs Arlovski",
+    "location": "Brasilia, Distrito Federal, Brazil"
+  },
+  {
+    "fightCardID": 290,
+    "date": "September 20, 2014",
+    "fightCardName": "UFC Fight Night: Hunt vs Nelson",
+    "location": "Saitama, Japan"
+  },
+  {
+    "fightCardID": 291,
+    "date": "September 27, 2014",
+    "fightCardName": "UFC 178: Johnson vs Cariaso",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 292,
+    "date": "October 04, 2014",
+    "fightCardName": "UFC Fight Night: Nelson vs Story",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 293,
+    "date": "October 04, 2014",
+    "fightCardName": "UFC Fight Night: MacDonald vs Saffiedine",
+    "location": "Halifax, Nova Scotia, Canada"
+  },
+  {
+    "fightCardID": 294,
+    "date": "October 25, 2014",
+    "fightCardName": "UFC 179: Aldo vs Mendes 2",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 295,
+    "date": "November 07, 2014",
+    "fightCardName": "UFC Fight Night: Rockhold vs Bisping",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 296,
+    "date": "November 08, 2014",
+    "fightCardName": "UFC Fight Night 56: Shogun vs Saint Preux",
+    "location": "Uberlandia, Minas Gerais, Brazil"
+  },
+  {
+    "fightCardID": 297,
+    "date": "November 15, 2014",
+    "fightCardName": "UFC 180: Werdum vs Hunt",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 298,
+    "date": "November 22, 2014",
+    "fightCardName": "UFC Fight Night: Edgar vs Swanson",
+    "location": "Austin, Texas, USA"
+  },
+  {
+    "fightCardID": 299,
+    "date": "December 06, 2014",
+    "fightCardName": "UFC 181: Hendricks vs Lawler II",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 300,
+    "date": "December 12, 2014",
+    "fightCardName": "The Ultimate Fighter: A Champion Will Be Crowned Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 301,
+    "date": "December 13, 2014",
+    "fightCardName": "UFC on FOX: Dos Santos vs Miocic",
+    "location": "Phoenix, Arizona, USA"
+  },
+  {
+    "fightCardID": 302,
+    "date": "December 20, 2014",
+    "fightCardName": "UFC Fight Night: Machida vs Dollaway",
+    "location": "Barueri, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 303,
+    "date": "January 03, 2015",
+    "fightCardName": "UFC 182: Jones vs Cormier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 304,
+    "date": "January 18, 2015",
+    "fightCardName": "UFC Fight Night: McGregor vs Siver",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 305,
+    "date": "January 24, 2015",
+    "fightCardName": "UFC on FOX: Gustafsson vs Johnson",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 306,
+    "date": "January 31, 2015",
+    "fightCardName": "UFC 183: Silva vs Diaz",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 307,
+    "date": "February 14, 2015",
+    "fightCardName": "UFC Fight Night: Henderson vs Thatch",
+    "location": "Broomfield, Colorado, USA"
+  },
+  {
+    "fightCardID": 308,
+    "date": "February 22, 2015",
+    "fightCardName": "UFC Fight Night: Bigfoot vs Mir",
+    "location": "Porto Alegre, Rio Grande do Sul, Brazil"
+  },
+  {
+    "fightCardID": 309,
+    "date": "February 28, 2015",
+    "fightCardName": "UFC 184: Rousey vs Zingano",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 310,
+    "date": "March 14, 2015",
+    "fightCardName": "UFC 185: Pettis vs Dos Anjos",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 311,
+    "date": "March 21, 2015",
+    "fightCardName": "UFC Fight Night: Maia vs LaFlare",
+    "location": "Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 312,
+    "date": "April 04, 2015",
+    "fightCardName": "UFC Fight Night: Mendes vs Lamas",
+    "location": "Fairfax, Virginia, USA"
+  },
+  {
+    "fightCardID": 313,
+    "date": "April 11, 2015",
+    "fightCardName": "UFC Fight Night: Gonzaga vs Cro Cop 2",
+    "location": "Krakow, Poland"
+  },
+  {
+    "fightCardID": 314,
+    "date": "April 18, 2015",
+    "fightCardName": "UFC on FOX: Machida vs Rockhold",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 315,
+    "date": "April 25, 2015",
+    "fightCardName": "UFC 186: Johnson vs Horiguchi",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 316,
+    "date": "May 09, 2015",
+    "fightCardName": "UFC Fight Night: Miocic vs Hunt",
+    "location": "Adelaide, South Australia, Australia"
+  },
+  {
+    "fightCardID": 317,
+    "date": "May 16, 2015",
+    "fightCardName": "UFC Fight Night: Edgar vs Faber",
+    "location": "Manila, Philippines"
+  },
+  {
+    "fightCardID": 318,
+    "date": "May 23, 2015",
+    "fightCardName": "UFC 187: Johnson vs Cormier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 319,
+    "date": "May 30, 2015",
+    "fightCardName": "UFC Fight Night: Condit vs Alves",
+    "location": "Goiania, Goias, Brazil"
+  },
+  {
+    "fightCardID": 320,
+    "date": "June 06, 2015",
+    "fightCardName": "UFC Fight Night: Boetsch vs Henderson",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 321,
+    "date": "June 13, 2015",
+    "fightCardName": "UFC 188: Velasquez vs Werdum",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 322,
+    "date": "June 20, 2015",
+    "fightCardName": "UFC Fight Night: Jedrzejczyk vs Penne",
+    "location": "Berlin, Berlin, Germany"
+  },
+  {
+    "fightCardID": 323,
+    "date": "June 27, 2015",
+    "fightCardName": "UFC Fight Night: Machida vs Romero",
+    "location": "Hollywood, Florida, USA"
+  },
+  {
+    "fightCardID": 324,
+    "date": "July 11, 2015",
+    "fightCardName": "UFC 189: Mendes vs McGregor",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 325,
+    "date": "July 12, 2015",
+    "fightCardName": "The Ultimate Fighter: American Top Team vs. Blackzilians Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 326,
+    "date": "July 15, 2015",
+    "fightCardName": "UFC Fight Night: Mir vs Duffee",
+    "location": "San Diego, California, USA"
+  },
+  {
+    "fightCardID": 327,
+    "date": "July 18, 2015",
+    "fightCardName": "UFC Fight Night: Bisping vs Leites",
+    "location": "Glasgow, Scotland, United Kingdom"
+  },
+  {
+    "fightCardID": 328,
+    "date": "July 25, 2015",
+    "fightCardName": "UFC on FOX: Dillashaw vs. Barao II",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 329,
+    "date": "August 01, 2015",
+    "fightCardName": "UFC 190: Rousey vs Correia",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 330,
+    "date": "August 08, 2015",
+    "fightCardName": "UFC Fight Night: Teixeira vs Saint Preux",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 331,
+    "date": "August 23, 2015",
+    "fightCardName": "UFC Fight Night: Holloway vs Oliveira",
+    "location": "Saskatoon, Saskatchewan, Canada"
+  },
+  {
+    "fightCardID": 332,
+    "date": "September 05, 2015",
+    "fightCardName": "UFC 191: Johnson vs Dodson 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 333,
+    "date": "September 26, 2015",
+    "fightCardName": "UFC Fight Night: Barnett vs Nelson",
+    "location": "Saitama, Japan"
+  },
+  {
+    "fightCardID": 334,
+    "date": "October 03, 2015",
+    "fightCardName": "UFC 192: Cormier vs Gustafsson",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 335,
+    "date": "October 24, 2015",
+    "fightCardName": "UFC Fight Night: Holohan vs Smolka",
+    "location": "Dublin, Leinster, Ireland"
+  },
+  {
+    "fightCardID": 336,
+    "date": "November 07, 2015",
+    "fightCardName": "UFC Fight Night: Belfort vs Henderson 3",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 337,
+    "date": "November 14, 2015",
+    "fightCardName": "UFC 193: Rousey vs Holm",
+    "location": "Melbourne, Victoria, Australia"
+  },
+  {
+    "fightCardID": 338,
+    "date": "November 21, 2015",
+    "fightCardName": "UFC Fight Night: Magny vs Gastelum",
+    "location": "Monterrey, Nuevo Leon, Mexico"
+  },
+  {
+    "fightCardID": 339,
+    "date": "November 28, 2015",
+    "fightCardName": "UFC Fight Night: Henderson vs Masvidal",
+    "location": "Seoul, South Korea"
+  },
+  {
+    "fightCardID": 340,
+    "date": "December 10, 2015",
+    "fightCardName": "UFC Fight Night: Namajunas vs. VanZant",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 341,
+    "date": "December 11, 2015",
+    "fightCardName": "The Ultimate Fighter: Team McGregor vs. Team Faber Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 342,
+    "date": "December 12, 2015",
+    "fightCardName": "UFC 194: Aldo vs McGregor",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 343,
+    "date": "December 19, 2015",
+    "fightCardName": "UFC on FOX: Dos Anjos vs. Cowboy 2",
+    "location": "Orlando, Florida, USA"
+  },
+  {
+    "fightCardID": 344,
+    "date": "January 02, 2016",
+    "fightCardName": "UFC 195: Lawler vs Condit",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 345,
+    "date": "January 17, 2016",
+    "fightCardName": "UFC Fight Night: Dillashaw vs Cruz",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 346,
+    "date": "January 30, 2016",
+    "fightCardName": "UFC on FOX: Johnson vs. Bader",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 347,
+    "date": "February 06, 2016",
+    "fightCardName": "UFC Fight Night: Hendricks vs Thompson",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 348,
+    "date": "February 21, 2016",
+    "fightCardName": "UFC Fight Night: Cowboy vs Cowboy",
+    "location": "Pittsburgh, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 349,
+    "date": "February 27, 2016",
+    "fightCardName": "UFC Fight Night: Silva vs Bisping",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 350,
+    "date": "March 05, 2016",
+    "fightCardName": "UFC 196: McGregor vs Diaz",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 351,
+    "date": "March 19, 2016",
+    "fightCardName": "UFC Fight Night: Hunt vs Mir",
+    "location": "Brisbane, Queensland, Australia"
+  },
+  {
+    "fightCardID": 352,
+    "date": "April 10, 2016",
+    "fightCardName": "UFC Fight Night: Rothwell vs Dos Santos",
+    "location": "Zagreb, Croatia"
+  },
+  {
+    "fightCardID": 353,
+    "date": "April 16, 2016",
+    "fightCardName": "UFC on FOX: Teixeira vs Evans",
+    "location": "Tampa, Florida, USA"
+  },
+  {
+    "fightCardID": 354,
+    "date": "April 23, 2016",
+    "fightCardName": "UFC 197: Jones vs Saint Preux",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 355,
+    "date": "May 08, 2016",
+    "fightCardName": "UFC Fight Night: Overeem vs Arlovski",
+    "location": "Rotterdam, Zuid-Holland, Netherlands"
+  },
+  {
+    "fightCardID": 356,
+    "date": "May 14, 2016",
+    "fightCardName": "UFC 198: Werdum vs Miocic",
+    "location": "Curitiba, Parana, Brazil"
+  },
+  {
+    "fightCardID": 357,
+    "date": "May 29, 2016",
+    "fightCardName": "UFC Fight Night: Almeida vs Garbrandt",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 358,
+    "date": "June 04, 2016",
+    "fightCardName": "UFC 199: Rockhold vs. Bisping 2",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 359,
+    "date": "June 18, 2016",
+    "fightCardName": "UFC Fight Night: MacDonald vs Thompson",
+    "location": "Ottawa, Ontario, Canada"
+  },
+  {
+    "fightCardID": 360,
+    "date": "July 07, 2016",
+    "fightCardName": "UFC Fight Night: Dos Anjos vs. Alvarez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 361,
+    "date": "July 08, 2016",
+    "fightCardName": "The Ultimate Fighter: Team Joanna vs. Team Cl\u00E1udia Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 362,
+    "date": "July 09, 2016",
+    "fightCardName": "UFC 200: Tate vs Nunes",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 363,
+    "date": "July 13, 2016",
+    "fightCardName": "UFC Fight Night: McDonald vs. Lineker",
+    "location": "Sioux Falls, South Dakota, USA"
+  },
+  {
+    "fightCardID": 364,
+    "date": "July 23, 2016",
+    "fightCardName": "UFC on FOX: Holm vs. Shevchenko",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 365,
+    "date": "July 30, 2016",
+    "fightCardName": "UFC 201: Lawler vs. Woodley",
+    "location": "Atlanta, Georgia, USA"
+  },
+  {
+    "fightCardID": 366,
+    "date": "August 06, 2016",
+    "fightCardName": "UFC Fight Night: Rodriguez vs. Caceres",
+    "location": "Salt Lake City, Utah, USA"
+  },
+  {
+    "fightCardID": 367,
+    "date": "August 20, 2016",
+    "fightCardName": "UFC 202: Diaz vs. McGregor 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 368,
+    "date": "August 27, 2016",
+    "fightCardName": "UFC on FOX: Maia vs. Condit",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 369,
+    "date": "September 03, 2016",
+    "fightCardName": "UFC Fight Night: Arlovski vs. Barnett",
+    "location": "Hamburg, Hamburg, Germany"
+  },
+  {
+    "fightCardID": 370,
+    "date": "September 10, 2016",
+    "fightCardName": "UFC 203: Miocic vs. Overeem",
+    "location": "Cleveland, Ohio, USA"
+  },
+  {
+    "fightCardID": 371,
+    "date": "September 17, 2016",
+    "fightCardName": "UFC Fight Night: Poirier vs. Johnson",
+    "location": "Hidalgo, Texas, USA"
+  },
+  {
+    "fightCardID": 372,
+    "date": "September 24, 2016",
+    "fightCardName": "UFC Fight Night: Cyborg vs. Lansberg",
+    "location": "Brasilia, Distrito Federal, Brazil"
+  },
+  {
+    "fightCardID": 373,
+    "date": "October 01, 2016",
+    "fightCardName": "UFC Fight Night: Lineker vs. Dodson",
+    "location": "Portland, Oregon, USA"
+  },
+  {
+    "fightCardID": 374,
+    "date": "October 08, 2016",
+    "fightCardName": "UFC 204: Bisping vs. Henderson",
+    "location": "Manchester, England, United Kingdom"
+  },
+  {
+    "fightCardID": 375,
+    "date": "November 05, 2016",
+    "fightCardName": "UFC Fight Night: Dos Anjos vs. Ferguson",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 376,
+    "date": "November 12, 2016",
+    "fightCardName": "UFC 205: Alvarez vs McGregor",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 377,
+    "date": "November 19, 2016",
+    "fightCardName": "UFC Fight Night: Mousasi vs. Hall 2",
+    "location": "Belfast, Northern Ireland, United Kingdom"
+  },
+  {
+    "fightCardID": 378,
+    "date": "November 19, 2016",
+    "fightCardName": "UFC Fight Night: Bader vs. Nogueira",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 379,
+    "date": "November 26, 2016",
+    "fightCardName": "UFC Fight Night: Whittaker vs. Brunson",
+    "location": "Melbourne, Victoria, Australia"
+  },
+  {
+    "fightCardID": 380,
+    "date": "December 03, 2016",
+    "fightCardName": "The Ultimate Fighter: Tournament of Champions Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 381,
+    "date": "December 09, 2016",
+    "fightCardName": "UFC Fight Night: Lewis vs. Abdurakhimov",
+    "location": "Albany, New York, USA"
+  },
+  {
+    "fightCardID": 382,
+    "date": "December 10, 2016",
+    "fightCardName": "UFC 206: Holloway vs. Pettis",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 383,
+    "date": "December 17, 2016",
+    "fightCardName": "UFC on FOX: VanZant vs. Waterson",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 384,
+    "date": "December 30, 2016",
+    "fightCardName": "UFC 207: Nunes vs. Rousey",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 385,
+    "date": "January 15, 2017",
+    "fightCardName": "UFC Fight Night: Rodriguez vs. Penn",
+    "location": "Phoenix, Arizona, USA"
+  },
+  {
+    "fightCardID": 386,
+    "date": "January 28, 2017",
+    "fightCardName": "UFC on FOX: Shevchenko vs. Pena",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 387,
+    "date": "February 04, 2017",
+    "fightCardName": "UFC Fight Night: Bermudez vs. The Korean Zombie",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 388,
+    "date": "February 11, 2017",
+    "fightCardName": "UFC 208: Holm vs. De Randamie",
+    "location": "Brooklyn, New York, USA"
+  },
+  {
+    "fightCardID": 389,
+    "date": "February 19, 2017",
+    "fightCardName": "UFC Fight Night: Lewis vs. Browne",
+    "location": "Halifax, Nova Scotia, Canada"
+  },
+  {
+    "fightCardID": 390,
+    "date": "March 04, 2017",
+    "fightCardName": "UFC 209: Woodley vs. Thompson 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 391,
+    "date": "March 11, 2017",
+    "fightCardName": "UFC Fight Night: Belfort vs. Gastelum",
+    "location": "Fortaleza, Ceara, Brazil"
+  },
+  {
+    "fightCardID": 392,
+    "date": "March 18, 2017",
+    "fightCardName": "UFC Fight Night: Manuwa vs. Anderson",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 393,
+    "date": "April 08, 2017",
+    "fightCardName": "UFC 210: Cormier vs. Johnson 2",
+    "location": "Buffalo, New York, USA"
+  },
+  {
+    "fightCardID": 394,
+    "date": "April 15, 2017",
+    "fightCardName": "UFC on FOX: Johnson vs. Reis",
+    "location": "Kansas City, Missouri, USA"
+  },
+  {
+    "fightCardID": 395,
+    "date": "April 22, 2017",
+    "fightCardName": "UFC Fight Night: Swanson vs. Lobov",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 396,
+    "date": "May 13, 2017",
+    "fightCardName": "UFC 211: Miocic vs. Dos Santos",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 397,
+    "date": "May 28, 2017",
+    "fightCardName": "UFC Fight Night: Gustafsson vs. Teixeira",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 398,
+    "date": "June 03, 2017",
+    "fightCardName": "UFC 212: Aldo vs. Holloway",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 399,
+    "date": "June 10, 2017",
+    "fightCardName": "UFC Fight Night: Lewis vs. Hunt",
+    "location": "Auckland, New Zealand"
+  },
+  {
+    "fightCardID": 400,
+    "date": "June 17, 2017",
+    "fightCardName": "UFC Fight Night: Holm vs. Correia",
+    "location": "Kallang, Singapore"
+  },
+  {
+    "fightCardID": 401,
+    "date": "June 25, 2017",
+    "fightCardName": "UFC Fight Night: Chiesa vs. Lee",
+    "location": "Oklahoma City, Oklahoma, USA"
+  },
+  {
+    "fightCardID": 402,
+    "date": "July 07, 2017",
+    "fightCardName": "The Ultimate Fighter: Redemption Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 403,
+    "date": "July 08, 2017",
+    "fightCardName": "UFC 213: Romero vs. Whittaker",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 404,
+    "date": "July 16, 2017",
+    "fightCardName": "UFC Fight Night: Nelson vs. Ponzinibbio",
+    "location": "Glasgow, Scotland, United Kingdom"
+  },
+  {
+    "fightCardID": 405,
+    "date": "July 22, 2017",
+    "fightCardName": "UFC Fight Night: Weidman vs. Gastelum",
+    "location": "Uniondale, New York, USA"
+  },
+  {
+    "fightCardID": 406,
+    "date": "July 29, 2017",
+    "fightCardName": "UFC 214: Cormier vs. Jones 2",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 407,
+    "date": "August 05, 2017",
+    "fightCardName": "UFC Fight Night: Pettis vs. Moreno",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 408,
+    "date": "September 02, 2017",
+    "fightCardName": "UFC Fight Night: Volkov vs. Struve",
+    "location": "Rotterdam, Zuid-Holland, Netherlands"
+  },
+  {
+    "fightCardID": 409,
+    "date": "September 09, 2017",
+    "fightCardName": "UFC 215: Nunes vs Shevchenko 2",
+    "location": "Edmonton, Alberta, Canada"
+  },
+  {
+    "fightCardID": 410,
+    "date": "September 16, 2017",
+    "fightCardName": "UFC Fight Night: Rockhold vs. Branch",
+    "location": "Pittsburgh, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 411,
+    "date": "September 22, 2017",
+    "fightCardName": "UFC Fight Night: Saint Preux vs. Okami",
+    "location": "Saitama, Saitama, Japan"
+  },
+  {
+    "fightCardID": 412,
+    "date": "October 07, 2017",
+    "fightCardName": "UFC 216: Ferguson vs. Lee",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 413,
+    "date": "October 21, 2017",
+    "fightCardName": "UFC Fight Night: Cerrone vs. Till",
+    "location": "Gdansk, Poland"
+  },
+  {
+    "fightCardID": 414,
+    "date": "October 28, 2017",
+    "fightCardName": "UFC Fight Night: Brunson vs. Machida",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 415,
+    "date": "November 04, 2017",
+    "fightCardName": "UFC 217: Bisping vs. St-Pierre",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 416,
+    "date": "November 11, 2017",
+    "fightCardName": "UFC Fight Night: Poirier vs. Pettis",
+    "location": "Norfolk, Virginia, USA"
+  },
+  {
+    "fightCardID": 417,
+    "date": "November 18, 2017",
+    "fightCardName": "UFC Fight Night: Werdum vs. Tybura",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 418,
+    "date": "November 25, 2017",
+    "fightCardName": "UFC Fight Night: Bisping vs. Gastelum",
+    "location": "Shanghai, Hebei, China"
+  },
+  {
+    "fightCardID": 419,
+    "date": "December 01, 2017",
+    "fightCardName": "The Ultimate Fighter: A New World Champion Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 420,
+    "date": "December 02, 2017",
+    "fightCardName": "UFC 218: Holloway vs. Aldo 2",
+    "location": "Detroit, Michigan, USA"
+  },
+  {
+    "fightCardID": 421,
+    "date": "December 09, 2017",
+    "fightCardName": "UFC Fight Night: Swanson vs. Ortega",
+    "location": "Fresno, California, USA"
+  },
+  {
+    "fightCardID": 422,
+    "date": "December 16, 2017",
+    "fightCardName": "UFC Fight Night: Lawler vs. Dos Anjos",
+    "location": "Winnipeg, Manitoba, Canada"
+  },
+  {
+    "fightCardID": 423,
+    "date": "December 30, 2017",
+    "fightCardName": "UFC 219: Cyborg vs. Holm",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 424,
+    "date": "January 14, 2018",
+    "fightCardName": "UFC Fight Night: Stephens vs. Choi",
+    "location": "St. Louis, Missouri, USA"
+  },
+  {
+    "fightCardID": 425,
+    "date": "January 20, 2018",
+    "fightCardName": "UFC 220: Miocic vs. Ngannou",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 426,
+    "date": "January 27, 2018",
+    "fightCardName": "UFC Fight Night: Jacare vs. Brunson 2",
+    "location": "Charlotte, North Carolina, USA"
+  },
+  {
+    "fightCardID": 427,
+    "date": "February 03, 2018",
+    "fightCardName": "UFC Fight Night: Machida vs. Anders",
+    "location": "Belem, Para, Brazil"
+  },
+  {
+    "fightCardID": 428,
+    "date": "February 10, 2018",
+    "fightCardName": "UFC 221: Romero vs. Rockhold",
+    "location": "Perth, Western Australia, Australia"
+  },
+  {
+    "fightCardID": 429,
+    "date": "February 18, 2018",
+    "fightCardName": "UFC Fight Night: Cerrone vs. Medeiros",
+    "location": "Austin, Texas, USA"
+  },
+  {
+    "fightCardID": 430,
+    "date": "February 24, 2018",
+    "fightCardName": "UFC Fight Night: Emmett vs. Stephens",
+    "location": "Orlando, Florida, USA"
+  },
+  {
+    "fightCardID": 431,
+    "date": "March 03, 2018",
+    "fightCardName": "UFC 222: Cyborg vs. Kunitskaya",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 432,
+    "date": "March 17, 2018",
+    "fightCardName": "UFC Fight Night: Werdum vs. Volkov",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 433,
+    "date": "April 07, 2018",
+    "fightCardName": "UFC 223: Khabib vs. Iaquinta",
+    "location": "Brooklyn, New York, USA"
+  },
+  {
+    "fightCardID": 434,
+    "date": "April 14, 2018",
+    "fightCardName": "UFC Fight Night: Poirier vs. Gaethje",
+    "location": "Glendale, Arizona, USA"
+  },
+  {
+    "fightCardID": 435,
+    "date": "April 21, 2018",
+    "fightCardName": "UFC Fight Night: Barboza vs. Lee",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 436,
+    "date": "May 12, 2018",
+    "fightCardName": "UFC 224: Nunes vs. Pennington",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 437,
+    "date": "May 19, 2018",
+    "fightCardName": "UFC Fight Night: Maia vs. Usman",
+    "location": "Santiago, Chile"
+  },
+  {
+    "fightCardID": 438,
+    "date": "May 27, 2018",
+    "fightCardName": "UFC Fight Night: Thompson vs. Till",
+    "location": "Liverpool, England, United Kingdom"
+  },
+  {
+    "fightCardID": 439,
+    "date": "June 01, 2018",
+    "fightCardName": "UFC Fight Night: Rivera vs. Moraes",
+    "location": "Utica, New York, USA"
+  },
+  {
+    "fightCardID": 440,
+    "date": "June 09, 2018",
+    "fightCardName": "UFC 225: Whittaker vs. Romero 2",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 441,
+    "date": "June 23, 2018",
+    "fightCardName": "UFC Fight Night: Cowboy vs. Edwards",
+    "location": "Kallang, Singapore"
+  },
+  {
+    "fightCardID": 442,
+    "date": "July 06, 2018",
+    "fightCardName": "The Ultimate Fighter: Undefeated Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 443,
+    "date": "July 07, 2018",
+    "fightCardName": "UFC 226: Miocic vs. Cormier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 444,
+    "date": "July 14, 2018",
+    "fightCardName": "UFC Fight Night: Dos Santos vs. Ivanov",
+    "location": "Boise, Idaho, USA"
+  },
+  {
+    "fightCardID": 445,
+    "date": "July 22, 2018",
+    "fightCardName": "UFC Fight Night: Shogun vs. Smith",
+    "location": "Hamburg, Hamburg, Germany"
+  },
+  {
+    "fightCardID": 446,
+    "date": "July 28, 2018",
+    "fightCardName": "UFC Fight Night: Alvarez vs. Poirier 2",
+    "location": "Calgary, Alberta, Canada"
+  },
+  {
+    "fightCardID": 447,
+    "date": "August 04, 2018",
+    "fightCardName": "UFC 227: Dillashaw vs. Garbrandt 2",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 448,
+    "date": "August 25, 2018",
+    "fightCardName": "UFC Fight Night: Gaethje vs. Vick",
+    "location": "Lincoln, Nebraska, USA"
+  },
+  {
+    "fightCardID": 449,
+    "date": "September 08, 2018",
+    "fightCardName": "UFC 228: Woodley vs. Till",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 450,
+    "date": "September 15, 2018",
+    "fightCardName": "UFC Fight Night: Hunt vs. Oleinik",
+    "location": "Moscow, Moscow, Russia"
+  },
+  {
+    "fightCardID": 451,
+    "date": "September 22, 2018",
+    "fightCardName": "UFC Fight Night: Marreta vs. Anders",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 452,
+    "date": "October 06, 2018",
+    "fightCardName": "UFC 229: Khabib vs. McGregor",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 453,
+    "date": "October 27, 2018",
+    "fightCardName": "UFC Fight Night: Oezdemir vs. Smith",
+    "location": "Moncton, New Brunswick, Canada"
+  },
+  {
+    "fightCardID": 454,
+    "date": "November 03, 2018",
+    "fightCardName": "UFC 230: Cormier vs. Lewis",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 455,
+    "date": "November 10, 2018",
+    "fightCardName": "UFC Fight Night: Korean Zombie vs. Rodriguez",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 456,
+    "date": "November 17, 2018",
+    "fightCardName": "UFC Fight Night: Magny vs. Ponzinibbio",
+    "location": "Buenos Aires, Buenos Aires, Argentina"
+  },
+  {
+    "fightCardID": 457,
+    "date": "November 24, 2018",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Ngannou 2",
+    "location": "Beijing, China"
+  },
+  {
+    "fightCardID": 458,
+    "date": "November 30, 2018",
+    "fightCardName": "The Ultimate Fighter: Heavy Hitters Finale",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 459,
+    "date": "December 01, 2018",
+    "fightCardName": "UFC Fight Night: Dos Santos vs. Tuivasa",
+    "location": "Adelaide, South Australia, Australia"
+  },
+  {
+    "fightCardID": 460,
+    "date": "December 08, 2018",
+    "fightCardName": "UFC 231: Holloway vs. Ortega",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 461,
+    "date": "December 15, 2018",
+    "fightCardName": "UFC Fight Night: Lee vs. Iaquinta",
+    "location": "Milwaukee, Wisconsin, USA"
+  },
+  {
+    "fightCardID": 462,
+    "date": "December 29, 2018",
+    "fightCardName": "UFC 232: Jones vs. Gustafsson 2",
+    "location": "Los Angeles, California, USA"
+  },
+  {
+    "fightCardID": 463,
+    "date": "January 19, 2019",
+    "fightCardName": "UFC Fight Night: Cejudo vs. Dillashaw",
+    "location": "Brooklyn, New York, USA"
+  },
+  {
+    "fightCardID": 464,
+    "date": "February 02, 2019",
+    "fightCardName": "UFC Fight Night: Assuncao vs. Moraes 2",
+    "location": "Fortaleza, Ceara, Brazil"
+  },
+  {
+    "fightCardID": 465,
+    "date": "February 09, 2019",
+    "fightCardName": "UFC 234: Adesanya vs. Silva",
+    "location": "Melbourne, Victoria, Australia"
+  },
+  {
+    "fightCardID": 466,
+    "date": "February 17, 2019",
+    "fightCardName": "UFC Fight Night: Ngannou vs. Velasquez",
+    "location": "Phoenix, Arizona, USA"
+  },
+  {
+    "fightCardID": 467,
+    "date": "February 23, 2019",
+    "fightCardName": "UFC Fight Night: Blachowicz vs. Santos",
+    "location": "Prague, Czech Republic"
+  },
+  {
+    "fightCardID": 468,
+    "date": "March 02, 2019",
+    "fightCardName": "UFC 235: Jones vs. Smith",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 469,
+    "date": "March 09, 2019",
+    "fightCardName": "UFC Fight Night: Lewis vs. Dos Santos",
+    "location": "Wichita, Kansas, USA"
+  },
+  {
+    "fightCardID": 470,
+    "date": "March 16, 2019",
+    "fightCardName": "UFC Fight Night: Till vs. Masvidal",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 471,
+    "date": "March 23, 2019",
+    "fightCardName": "UFC Fight Night: Thompson vs. Pettis",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 472,
+    "date": "March 30, 2019",
+    "fightCardName": "UFC Fight Night: Barboza vs. Gaethje",
+    "location": "Philadelphia, Pennsylvania, USA"
+  },
+  {
+    "fightCardID": 473,
+    "date": "April 13, 2019",
+    "fightCardName": "UFC 236: Holloway vs. Poirier 2",
+    "location": "Atlanta, Georgia, USA"
+  },
+  {
+    "fightCardID": 474,
+    "date": "April 20, 2019",
+    "fightCardName": "UFC Fight Night: Overeem vs. Oleinik",
+    "location": "Saint Petersburg, Saint Petersburg, Russia"
+  },
+  {
+    "fightCardID": 475,
+    "date": "April 27, 2019",
+    "fightCardName": "UFC Fight Night: Jacare vs. Hermansson",
+    "location": "Sunrise, Florida, USA"
+  },
+  {
+    "fightCardID": 476,
+    "date": "May 04, 2019",
+    "fightCardName": "UFC Fight Night: Iaquinta vs. Cowboy",
+    "location": "Ottawa, Ontario, Canada"
+  },
+  {
+    "fightCardID": 477,
+    "date": "May 11, 2019",
+    "fightCardName": "UFC 237: Namajunas vs. Andrade",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 478,
+    "date": "May 18, 2019",
+    "fightCardName": "UFC Fight Night: Dos Anjos vs. Lee",
+    "location": "Rochester, New York, USA"
+  },
+  {
+    "fightCardID": 479,
+    "date": "June 01, 2019",
+    "fightCardName": "UFC Fight Night: Gustafsson vs. Smith",
+    "location": "Stockholm, Sweden"
+  },
+  {
+    "fightCardID": 480,
+    "date": "June 08, 2019",
+    "fightCardName": "UFC 238: Cejudo vs. Moraes",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 481,
+    "date": "June 22, 2019",
+    "fightCardName": "UFC Fight Night: Moicano vs. The Korean Zombie",
+    "location": "Greenville, South Carolina, USA"
+  },
+  {
+    "fightCardID": 482,
+    "date": "June 29, 2019",
+    "fightCardName": "UFC Fight Night: Ngannou vs. Dos Santos",
+    "location": "Minneapolis, Minnesota, USA"
+  },
+  {
+    "fightCardID": 483,
+    "date": "July 06, 2019",
+    "fightCardName": "UFC 239: Jones vs. Santos",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 484,
+    "date": "July 13, 2019",
+    "fightCardName": "UFC Fight Night: De Randamie vs. Ladd",
+    "location": "Sacramento, California, USA"
+  },
+  {
+    "fightCardID": 485,
+    "date": "July 20, 2019",
+    "fightCardName": "UFC Fight Night: Dos Anjos vs. Edwards",
+    "location": "San Antonio, Texas, USA"
+  },
+  {
+    "fightCardID": 486,
+    "date": "July 27, 2019",
+    "fightCardName": "UFC 240: Holloway vs. Edgar",
+    "location": "Edmonton, Alberta, Canada"
+  },
+  {
+    "fightCardID": 487,
+    "date": "August 03, 2019",
+    "fightCardName": "UFC Fight Night: Covington vs. Lawler",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 488,
+    "date": "August 10, 2019",
+    "fightCardName": "UFC Fight Night: Shevchenko vs. Carmouche 2",
+    "location": "Montevideo, Uruguay"
+  },
+  {
+    "fightCardID": 489,
+    "date": "August 17, 2019",
+    "fightCardName": "UFC 241: Cormier vs. Miocic 2",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 490,
+    "date": "August 31, 2019",
+    "fightCardName": "UFC Fight Night: Andrade vs. Zhang",
+    "location": "Shenzhen, Guangdong, China"
+  },
+  {
+    "fightCardID": 491,
+    "date": "September 07, 2019",
+    "fightCardName": "UFC 242: Khabib vs. Poirier",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 492,
+    "date": "September 14, 2019",
+    "fightCardName": "UFC Fight Night: Cowboy vs. Gaethje",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 493,
+    "date": "September 21, 2019",
+    "fightCardName": "UFC Fight Night: Rodriguez vs. Stephens",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 494,
+    "date": "September 28, 2019",
+    "fightCardName": "UFC Fight Night: Hermansson vs. Cannonier",
+    "location": "Copenhagen, Denmark"
+  },
+  {
+    "fightCardID": 495,
+    "date": "October 05, 2019",
+    "fightCardName": "UFC 243: Whittaker vs. Adesanya",
+    "location": "Melbourne, Victoria, Australia"
+  },
+  {
+    "fightCardID": 496,
+    "date": "October 12, 2019",
+    "fightCardName": "UFC Fight Night: Joanna vs. Waterson",
+    "location": "Tampa, Florida, USA"
+  },
+  {
+    "fightCardID": 497,
+    "date": "October 18, 2019",
+    "fightCardName": "UFC Fight Night: Reyes vs. Weidman",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 498,
+    "date": "October 26, 2019",
+    "fightCardName": "UFC Fight Night: Maia vs. Askren",
+    "location": "Kallang, Singapore"
+  },
+  {
+    "fightCardID": 499,
+    "date": "November 02, 2019",
+    "fightCardName": "UFC 244: Masvidal vs. Diaz",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 500,
+    "date": "November 09, 2019",
+    "fightCardName": "UFC Fight Night: Zabit vs. Kattar",
+    "location": "Moscow, Moscow, Russia"
+  },
+  {
+    "fightCardID": 501,
+    "date": "November 16, 2019",
+    "fightCardName": "UFC Fight Night: Blachowicz vs. Jacare",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 502,
+    "date": "December 07, 2019",
+    "fightCardName": "UFC Fight Night: Overeem vs. Rozenstruik",
+    "location": "Washington, DC, USA"
+  },
+  {
+    "fightCardID": 503,
+    "date": "December 14, 2019",
+    "fightCardName": "UFC 245: Usman vs. Covington",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 504,
+    "date": "December 21, 2019",
+    "fightCardName": "UFC Fight Night: Edgar vs. The Korean Zombie",
+    "location": "Busan, South Korea"
+  },
+  {
+    "fightCardID": 505,
+    "date": "January 18, 2020",
+    "fightCardName": "UFC 246: McGregor vs. Cowboy",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 506,
+    "date": "January 25, 2020",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Dos Santos",
+    "location": "Raleigh, North Carolina, USA"
+  },
+  {
+    "fightCardID": 507,
+    "date": "February 08, 2020",
+    "fightCardName": "UFC 247: Jones vs. Reyes",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 508,
+    "date": "February 15, 2020",
+    "fightCardName": "UFC Fight Night: Anderson vs. Blachowicz",
+    "location": "Rio Rancho, New Mexico, USA"
+  },
+  {
+    "fightCardID": 509,
+    "date": "February 22, 2020",
+    "fightCardName": "UFC Fight Night: Felder vs. Hooker",
+    "location": "Auckland, New Zealand"
+  },
+  {
+    "fightCardID": 510,
+    "date": "February 29, 2020",
+    "fightCardName": "UFC Fight Night: Benavidez vs. Figueiredo",
+    "location": "Norfolk, Virginia, USA"
+  },
+  {
+    "fightCardID": 511,
+    "date": "March 07, 2020",
+    "fightCardName": "UFC 248: Adesanya vs. Romero",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 512,
+    "date": "March 14, 2020",
+    "fightCardName": "UFC Fight Night: Lee vs. Oliveira",
+    "location": "Brasilia, Distrito Federal, Brazil"
+  },
+  {
+    "fightCardID": 513,
+    "date": "May 09, 2020",
+    "fightCardName": "UFC 249: Ferguson vs. Gaethje",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 514,
+    "date": "May 13, 2020",
+    "fightCardName": "UFC Fight Night: Smith vs. Teixeira",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 515,
+    "date": "May 16, 2020",
+    "fightCardName": "UFC Fight Night: Overeem vs. Harris",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 516,
+    "date": "May 30, 2020",
+    "fightCardName": "UFC Fight Night: Woodley vs. Burns",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 517,
+    "date": "June 06, 2020",
+    "fightCardName": "UFC 250: Nunes vs. Spencer",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 518,
+    "date": "June 13, 2020",
+    "fightCardName": "UFC Fight Night: Eye vs. Calvillo",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 519,
+    "date": "June 20, 2020",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Volkov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 520,
+    "date": "June 27, 2020",
+    "fightCardName": "UFC Fight Night: Poirier vs. Hooker",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 521,
+    "date": "July 11, 2020",
+    "fightCardName": "UFC 251: Usman vs. Masvidal",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 522,
+    "date": "July 15, 2020",
+    "fightCardName": "UFC Fight Night: Kattar vs. Ige",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 523,
+    "date": "July 18, 2020",
+    "fightCardName": "UFC Fight Night: Figueiredo vs. Benavidez 2",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 524,
+    "date": "July 25, 2020",
+    "fightCardName": "UFC Fight Night: Whittaker vs. Till",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 525,
+    "date": "August 01, 2020",
+    "fightCardName": "UFC Fight Night: Brunson vs. Shahbazyan",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 526,
+    "date": "August 08, 2020",
+    "fightCardName": "UFC Fight Night: Lewis vs. Oleinik",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 527,
+    "date": "August 15, 2020",
+    "fightCardName": "UFC 252: Miocic vs. Cormier 3",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 528,
+    "date": "August 22, 2020",
+    "fightCardName": "UFC Fight Night: Munhoz vs. Edgar",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 529,
+    "date": "August 29, 2020",
+    "fightCardName": "UFC Fight Night: Smith vs. Rakic",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 530,
+    "date": "September 05, 2020",
+    "fightCardName": "UFC Fight Night: Overeem vs. Sakai",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 531,
+    "date": "September 12, 2020",
+    "fightCardName": "UFC Fight Night: Waterson vs. Hill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 532,
+    "date": "September 19, 2020",
+    "fightCardName": "UFC Fight Night: Covington vs. Woodley",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 533,
+    "date": "September 26, 2020",
+    "fightCardName": "UFC 253: Adesanya vs. Costa",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 534,
+    "date": "October 03, 2020",
+    "fightCardName": "UFC Fight Night: Holm vs. Aldana",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 535,
+    "date": "October 10, 2020",
+    "fightCardName": "UFC Fight Night: Moraes vs. Sandhagen",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 536,
+    "date": "October 17, 2020",
+    "fightCardName": "UFC Fight Night: Ortega vs. The Korean Zombie",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 537,
+    "date": "October 24, 2020",
+    "fightCardName": "UFC 254: Khabib vs. Gaethje",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 538,
+    "date": "October 31, 2020",
+    "fightCardName": "UFC Fight Night: Hall vs. Silva",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 539,
+    "date": "November 07, 2020",
+    "fightCardName": "UFC Fight Night: Santos vs. Teixeira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 540,
+    "date": "November 14, 2020",
+    "fightCardName": "UFC Fight Night: Felder vs. Dos Anjos",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 541,
+    "date": "November 21, 2020",
+    "fightCardName": "UFC 255: Figueiredo vs. Perez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 542,
+    "date": "November 28, 2020",
+    "fightCardName": "UFC Fight Night: Smith vs. Clark",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 543,
+    "date": "December 05, 2020",
+    "fightCardName": "UFC Fight Night: Hermansson vs. Vettori",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 544,
+    "date": "December 12, 2020",
+    "fightCardName": "UFC 256: Figueiredo vs. Moreno",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 545,
+    "date": "December 19, 2020",
+    "fightCardName": "UFC Fight Night: Thompson vs. Neal",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 546,
+    "date": "January 16, 2021",
+    "fightCardName": "UFC Fight Night: Holloway vs. Kattar",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 547,
+    "date": "January 20, 2021",
+    "fightCardName": "UFC Fight Night: Chiesa vs. Magny",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 548,
+    "date": "January 23, 2021",
+    "fightCardName": "UFC 257: Poirier vs. McGregor",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 549,
+    "date": "February 06, 2021",
+    "fightCardName": "UFC Fight Night: Overeem vs. Volkov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 550,
+    "date": "February 13, 2021",
+    "fightCardName": "UFC 258: Usman vs. Burns",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 551,
+    "date": "February 20, 2021",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Lewis",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 552,
+    "date": "February 27, 2021",
+    "fightCardName": "UFC Fight Night: Rozenstruik vs. Gane",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 553,
+    "date": "March 06, 2021",
+    "fightCardName": "UFC 259: Blachowicz vs. Adesanya",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 554,
+    "date": "March 13, 2021",
+    "fightCardName": "UFC Fight Night: Edwards vs. Muhammad",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 555,
+    "date": "March 20, 2021",
+    "fightCardName": "UFC Fight Night: Brunson vs. Holland",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 556,
+    "date": "March 27, 2021",
+    "fightCardName": "UFC 260: Miocic vs. Ngannou",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 557,
+    "date": "April 10, 2021",
+    "fightCardName": "UFC Fight Night: Vettori vs. Holland",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 558,
+    "date": "April 17, 2021",
+    "fightCardName": "UFC Fight Night: Whittaker vs. Gastelum",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 559,
+    "date": "April 24, 2021",
+    "fightCardName": "UFC 261: Usman vs. Masvidal 2",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 560,
+    "date": "May 01, 2021",
+    "fightCardName": "UFC Fight Night: Reyes vs. Prochazka",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 561,
+    "date": "May 08, 2021",
+    "fightCardName": "UFC Fight Night: Rodriguez vs. Waterson",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 562,
+    "date": "May 15, 2021",
+    "fightCardName": "UFC 262: Oliveira vs. Chandler",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 563,
+    "date": "May 22, 2021",
+    "fightCardName": "UFC Fight Night: Font vs. Garbrandt",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 564,
+    "date": "June 05, 2021",
+    "fightCardName": "UFC Fight Night: Rozenstruik vs. Sakai",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 565,
+    "date": "June 12, 2021",
+    "fightCardName": "UFC 263: Adesanya vs. Vettori 2",
+    "location": "Glendale, Arizona, USA"
+  },
+  {
+    "fightCardID": 566,
+    "date": "June 19, 2021",
+    "fightCardName": "UFC Fight Night: Jung vs. Ige",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 567,
+    "date": "June 26, 2021",
+    "fightCardName": "UFC Fight Night: Gane vs. Volkov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 568,
+    "date": "July 10, 2021",
+    "fightCardName": "UFC 264: Poirier vs. McGregor 3",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 569,
+    "date": "July 17, 2021",
+    "fightCardName": "UFC Fight Night: Makhachev vs. Moises",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 570,
+    "date": "July 24, 2021",
+    "fightCardName": "UFC Fight Night: Sandhagen vs. Dillashaw",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 571,
+    "date": "July 31, 2021",
+    "fightCardName": "UFC Fight Night: Hall vs. Strickland",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 572,
+    "date": "August 07, 2021",
+    "fightCardName": "UFC 265: Lewis vs. Gane",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 573,
+    "date": "August 21, 2021",
+    "fightCardName": "UFC Fight Night: Cannonier vs. Gastelum",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 574,
+    "date": "August 28, 2021",
+    "fightCardName": "UFC Fight Night: Barboza vs. Chikadze",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 575,
+    "date": "September 04, 2021",
+    "fightCardName": "UFC Fight Night: Brunson vs. Till",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 576,
+    "date": "September 18, 2021",
+    "fightCardName": "UFC Fight Night: Smith vs. Spann",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 577,
+    "date": "September 25, 2021",
+    "fightCardName": "UFC 266: Volkanovski vs. Ortega",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 578,
+    "date": "October 02, 2021",
+    "fightCardName": "UFC Fight Night: Santos vs. Walker",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 579,
+    "date": "October 09, 2021",
+    "fightCardName": "UFC Fight Night: Dern vs. Rodriguez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 580,
+    "date": "October 16, 2021",
+    "fightCardName": "UFC Fight Night: Ladd vs. Dumont",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 581,
+    "date": "October 23, 2021",
+    "fightCardName": "UFC Fight Night: Costa vs. Vettori",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 582,
+    "date": "October 30, 2021",
+    "fightCardName": "UFC 267: Blachowicz vs. Teixeira",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 583,
+    "date": "November 06, 2021",
+    "fightCardName": "UFC 268: Usman vs. Covington 2",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 584,
+    "date": "November 13, 2021",
+    "fightCardName": "UFC Fight Night: Holloway vs. Rodriguez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 585,
+    "date": "November 20, 2021",
+    "fightCardName": "UFC Fight Night: Vieira vs. Tate",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 586,
+    "date": "December 04, 2021",
+    "fightCardName": "UFC Fight Night: Font vs. Aldo",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 587,
+    "date": "December 11, 2021",
+    "fightCardName": "UFC 269: Oliveira vs. Poirier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 588,
+    "date": "December 18, 2021",
+    "fightCardName": "UFC Fight Night: Lewis vs. Daukaus",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 589,
+    "date": "January 15, 2022",
+    "fightCardName": "UFC Fight Night: Kattar vs. Chikadze",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 590,
+    "date": "January 22, 2022",
+    "fightCardName": "UFC 270: Ngannou vs. Gane",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 591,
+    "date": "February 05, 2022",
+    "fightCardName": "UFC Fight Night: Hermansson vs. Strickland",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 592,
+    "date": "February 12, 2022",
+    "fightCardName": "UFC 271: Adesanya vs. Whittaker 2",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 593,
+    "date": "February 19, 2022",
+    "fightCardName": "UFC Fight Night: Walker vs. Hill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 594,
+    "date": "February 26, 2022",
+    "fightCardName": "UFC Fight Night: Makhachev vs. Green",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 595,
+    "date": "March 05, 2022",
+    "fightCardName": "UFC 272: Covington vs. Masvidal",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 596,
+    "date": "March 12, 2022",
+    "fightCardName": "UFC Fight Night: Santos vs. Ankalaev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 597,
+    "date": "March 19, 2022",
+    "fightCardName": "UFC Fight Night: Volkov vs. Aspinall",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 598,
+    "date": "March 26, 2022",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Daukaus",
+    "location": "Columbus, Ohio, USA"
+  },
+  {
+    "fightCardID": 599,
+    "date": "April 09, 2022",
+    "fightCardName": "UFC 273: Volkanovski vs. The Korean Zombie",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 600,
+    "date": "April 16, 2022",
+    "fightCardName": "UFC Fight Night: Luque vs. Muhammad",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 601,
+    "date": "April 23, 2022",
+    "fightCardName": "UFC Fight Night: Lemos vs. Andrade",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 602,
+    "date": "April 30, 2022",
+    "fightCardName": "UFC Fight Night: Font vs. Vera",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 603,
+    "date": "May 07, 2022",
+    "fightCardName": "UFC 274: Oliveira vs. Gaethje",
+    "location": "Phoenix, Arizona, USA"
+  },
+  {
+    "fightCardID": 604,
+    "date": "May 14, 2022",
+    "fightCardName": "UFC Fight Night: Blachowicz vs. Rakic",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 605,
+    "date": "May 21, 2022",
+    "fightCardName": "UFC Fight Night: Holm vs. Vieira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 606,
+    "date": "June 04, 2022",
+    "fightCardName": "UFC Fight Night: Volkov vs. Rozenstruik",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 607,
+    "date": "June 11, 2022",
+    "fightCardName": "UFC 275: Teixeira vs. Prochazka",
+    "location": "Kallang, Singapore"
+  },
+  {
+    "fightCardID": 608,
+    "date": "June 18, 2022",
+    "fightCardName": "UFC Fight Night: Kattar vs. Emmett",
+    "location": "Austin, Texas, USA"
+  },
+  {
+    "fightCardID": 609,
+    "date": "June 25, 2022",
+    "fightCardName": "UFC Fight Night: Tsarukyan vs. Gamrot",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 610,
+    "date": "July 02, 2022",
+    "fightCardName": "UFC 276: Adesanya vs. Cannonier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 611,
+    "date": "July 09, 2022",
+    "fightCardName": "UFC Fight Night: Dos Anjos vs. Fiziev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 612,
+    "date": "July 16, 2022",
+    "fightCardName": "UFC Fight Night: Ortega vs. Rodriguez",
+    "location": "Elmont, New York, USA"
+  },
+  {
+    "fightCardID": 613,
+    "date": "July 23, 2022",
+    "fightCardName": "UFC Fight Night: Blaydes vs. Aspinall",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 614,
+    "date": "July 30, 2022",
+    "fightCardName": "UFC 277: Pena vs. Nunes 2",
+    "location": "Dallas, Texas, USA"
+  },
+  {
+    "fightCardID": 615,
+    "date": "August 06, 2022",
+    "fightCardName": "UFC Fight Night: Santos vs. Hill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 616,
+    "date": "August 13, 2022",
+    "fightCardName": "UFC Fight Night: Vera vs. Cruz",
+    "location": "San Diego, California, USA"
+  },
+  {
+    "fightCardID": 617,
+    "date": "August 20, 2022",
+    "fightCardName": "UFC 278: Usman vs. Edwards",
+    "location": "Salt Lake City, Utah, USA"
+  },
+  {
+    "fightCardID": 618,
+    "date": "September 03, 2022",
+    "fightCardName": "UFC Fight Night: Gane vs. Tuivasa",
+    "location": "Paris, Ile-de-France, France"
+  },
+  {
+    "fightCardID": 619,
+    "date": "September 10, 2022",
+    "fightCardName": "UFC 279: Diaz vs. Ferguson",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 620,
+    "date": "September 17, 2022",
+    "fightCardName": "UFC Fight Night: Sandhagen vs. Song",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 621,
+    "date": "October 01, 2022",
+    "fightCardName": "UFC Fight Night: Dern vs. Yan",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 622,
+    "date": "October 15, 2022",
+    "fightCardName": "UFC Fight Night: Grasso vs. Araujo",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 623,
+    "date": "October 22, 2022",
+    "fightCardName": "UFC 280: Oliveira vs. Makhachev",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 624,
+    "date": "October 29, 2022",
+    "fightCardName": "UFC Fight Night: Kattar vs. Allen",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 625,
+    "date": "November 05, 2022",
+    "fightCardName": "UFC Fight Night: Rodriguez vs. Lemos",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 626,
+    "date": "November 12, 2022",
+    "fightCardName": "UFC 281: Adesanya vs. Pereira",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 627,
+    "date": "November 19, 2022",
+    "fightCardName": "UFC Fight Night: Nzechukwu vs. Cutelaba",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 628,
+    "date": "December 03, 2022",
+    "fightCardName": "UFC Fight Night: Thompson vs. Holland",
+    "location": "Orlando, Florida, USA"
+  },
+  {
+    "fightCardID": 629,
+    "date": "December 10, 2022",
+    "fightCardName": "UFC 282: Blachowicz vs. Ankalaev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 630,
+    "date": "December 17, 2022",
+    "fightCardName": "UFC Fight Night: Cannonier vs. Strickland",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 631,
+    "date": "January 14, 2023",
+    "fightCardName": "UFC Fight Night: Strickland vs. Imavov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 632,
+    "date": "January 21, 2023",
+    "fightCardName": "UFC 283: Teixeira vs. Hill",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 633,
+    "date": "February 04, 2023",
+    "fightCardName": "UFC Fight Night: Lewis vs. Spivac",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 634,
+    "date": "February 11, 2023",
+    "fightCardName": "UFC 284: Makhachev vs. Volkanovski",
+    "location": "Perth, Western Australia, Australia"
+  },
+  {
+    "fightCardID": 635,
+    "date": "February 18, 2023",
+    "fightCardName": "UFC Fight Night: Andrade vs. Blanchfield",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 636,
+    "date": "February 25, 2023",
+    "fightCardName": "UFC Fight Night: Muniz vs. Allen",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 637,
+    "date": "March 04, 2023",
+    "fightCardName": "UFC 285: Jones vs. Gane",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 638,
+    "date": "March 11, 2023",
+    "fightCardName": "UFC Fight Night: Yan vs. Dvalishvili",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 639,
+    "date": "March 18, 2023",
+    "fightCardName": "UFC 286: Edwards vs. Usman 3",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 640,
+    "date": "March 25, 2023",
+    "fightCardName": "UFC Fight Night: Vera vs. Sandhagen",
+    "location": "San Antonio, Texas, USA"
+  },
+  {
+    "fightCardID": 641,
+    "date": "April 08, 2023",
+    "fightCardName": "UFC 287: Pereira vs. Adesanya 2",
+    "location": "Miami, Florida, USA"
+  },
+  {
+    "fightCardID": 642,
+    "date": "April 15, 2023",
+    "fightCardName": "UFC Fight Night: Holloway vs. Allen",
+    "location": "Kansas City, Missouri, USA"
+  },
+  {
+    "fightCardID": 643,
+    "date": "April 22, 2023",
+    "fightCardName": "UFC Fight Night: Pavlovich vs. Blaydes",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 644,
+    "date": "April 29, 2023",
+    "fightCardName": "UFC Fight Night: Song vs. Simon",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 645,
+    "date": "May 06, 2023",
+    "fightCardName": "UFC 288: Sterling vs. Cejudo",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 646,
+    "date": "May 13, 2023",
+    "fightCardName": "UFC Fight Night: Rozenstruik vs. Almeida",
+    "location": "Charlotte, North Carolina, USA"
+  },
+  {
+    "fightCardID": 647,
+    "date": "May 20, 2023",
+    "fightCardName": "UFC Fight Night: Dern vs. Hill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 648,
+    "date": "June 03, 2023",
+    "fightCardName": "UFC Fight Night: Kara-France vs. Albazi",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 649,
+    "date": "June 10, 2023",
+    "fightCardName": "UFC 289: Nunes vs. Aldana",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 650,
+    "date": "June 17, 2023",
+    "fightCardName": "UFC Fight Night: Vettori vs. Cannonier",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 651,
+    "date": "June 24, 2023",
+    "fightCardName": "UFC Fight Night: Emmett vs. Topuria",
+    "location": "Jacksonville, Florida, USA"
+  },
+  {
+    "fightCardID": 652,
+    "date": "July 01, 2023",
+    "fightCardName": "UFC Fight Night: Strickland vs. Magomedov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 653,
+    "date": "July 08, 2023",
+    "fightCardName": "UFC 290: Volkanovski vs. Rodriguez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 654,
+    "date": "July 15, 2023",
+    "fightCardName": "UFC Fight Night: Holm vs. Bueno Silva",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 655,
+    "date": "July 22, 2023",
+    "fightCardName": "UFC Fight Night: Aspinall vs. Tybura",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 656,
+    "date": "July 29, 2023",
+    "fightCardName": "UFC 291: Poirier vs. Gaethje 2",
+    "location": "Salt Lake City, Utah, USA"
+  },
+  {
+    "fightCardID": 657,
+    "date": "August 05, 2023",
+    "fightCardName": "UFC Fight Night: Sandhagen vs. Font",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 658,
+    "date": "August 12, 2023",
+    "fightCardName": "UFC Fight Night: Luque vs. Dos Anjos",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 659,
+    "date": "August 19, 2023",
+    "fightCardName": "UFC 292: Sterling vs. O\u0027Malley",
+    "location": "Boston, Massachusetts, USA"
+  },
+  {
+    "fightCardID": 660,
+    "date": "August 26, 2023",
+    "fightCardName": "UFC Fight Night: Holloway vs. The Korean Zombie",
+    "location": "Kallang, Singapore"
+  },
+  {
+    "fightCardID": 661,
+    "date": "September 02, 2023",
+    "fightCardName": "UFC Fight Night: Gane vs. Spivac",
+    "location": "Paris, Ile-de-France, France"
+  },
+  {
+    "fightCardID": 662,
+    "date": "September 09, 2023",
+    "fightCardName": "UFC 293: Adesanya vs. Strickland",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 663,
+    "date": "September 16, 2023",
+    "fightCardName": "UFC Fight Night: Grasso vs. Shevchenko 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 664,
+    "date": "September 23, 2023",
+    "fightCardName": "UFC Fight Night: Fiziev vs. Gamrot",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 665,
+    "date": "October 07, 2023",
+    "fightCardName": "UFC Fight Night: Dawson vs. Green",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 666,
+    "date": "October 14, 2023",
+    "fightCardName": "UFC Fight Night: Yusuff vs. Barboza",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 667,
+    "date": "October 21, 2023",
+    "fightCardName": "UFC 294: Makhachev vs. Volkanovski 2",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 668,
+    "date": "November 04, 2023",
+    "fightCardName": "UFC Fight Night: Almeida vs. Lewis",
+    "location": "Sao Paulo, Sao Paulo, Brazil"
+  },
+  {
+    "fightCardID": 669,
+    "date": "November 11, 2023",
+    "fightCardName": "UFC 295: Prochazka vs. Pereira",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 670,
+    "date": "November 18, 2023",
+    "fightCardName": "UFC Fight Night: Allen vs. Craig",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 671,
+    "date": "December 02, 2023",
+    "fightCardName": "UFC Fight Night: Dariush vs. Tsarukyan",
+    "location": "Austin, Texas, USA"
+  },
+  {
+    "fightCardID": 672,
+    "date": "December 09, 2023",
+    "fightCardName": "UFC Fight Night: Song vs. Gutierrez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 673,
+    "date": "December 16, 2023",
+    "fightCardName": "UFC 296: Edwards vs. Covington",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 674,
+    "date": "January 13, 2024",
+    "fightCardName": "UFC Fight Night: Ankalaev vs. Walker 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 675,
+    "date": "January 20, 2024",
+    "fightCardName": "UFC 297: Strickland vs. Du Plessis",
+    "location": "Toronto, Ontario, Canada"
+  },
+  {
+    "fightCardID": 676,
+    "date": "February 03, 2024",
+    "fightCardName": "UFC Fight Night: Dolidze vs. Imavov",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 677,
+    "date": "February 10, 2024",
+    "fightCardName": "UFC Fight Night: Hermansson vs. Pyfer",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 678,
+    "date": "February 17, 2024",
+    "fightCardName": "UFC 298: Volkanovski vs. Topuria",
+    "location": "Anaheim, California, USA"
+  },
+  {
+    "fightCardID": 679,
+    "date": "February 24, 2024",
+    "fightCardName": "UFC Fight Night: Moreno vs. Royval 2",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 680,
+    "date": "March 02, 2024",
+    "fightCardName": "UFC Fight Night: Rozenstruik vs. Gaziev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 681,
+    "date": "March 09, 2024",
+    "fightCardName": "UFC 299: O\u0027Malley vs. Vera 2",
+    "location": "Miami, Florida, USA"
+  },
+  {
+    "fightCardID": 682,
+    "date": "March 16, 2024",
+    "fightCardName": "UFC Fight Night: Tuivasa vs. Tybura",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 683,
+    "date": "March 23, 2024",
+    "fightCardName": "UFC Fight Night: Ribas vs. Namajunas",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 684,
+    "date": "March 30, 2024",
+    "fightCardName": "UFC Fight Night: Blanchfield vs. Fiorot",
+    "location": "Atlantic City, New Jersey, USA"
+  },
+  {
+    "fightCardID": 685,
+    "date": "April 06, 2024",
+    "fightCardName": "UFC Fight Night: Allen vs. Curtis 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 686,
+    "date": "April 13, 2024",
+    "fightCardName": "UFC 300: Pereira vs. Hill",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 687,
+    "date": "April 27, 2024",
+    "fightCardName": "UFC Fight Night: Nicolau vs. Perez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 688,
+    "date": "May 04, 2024",
+    "fightCardName": "UFC 301: Pantoja vs. Erceg",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 689,
+    "date": "May 11, 2024",
+    "fightCardName": "UFC Fight Night: Lewis vs. Nascimento",
+    "location": "St. Louis, Missouri, USA"
+  },
+  {
+    "fightCardID": 690,
+    "date": "May 18, 2024",
+    "fightCardName": "UFC Fight Night: Barboza vs. Murphy",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 691,
+    "date": "June 01, 2024",
+    "fightCardName": "UFC 302: Makhachev vs. Poirier",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 692,
+    "date": "June 08, 2024",
+    "fightCardName": "UFC Fight Night: Cannonier vs. Imavov",
+    "location": "Louisville, Kentucky, USA"
+  },
+  {
+    "fightCardID": 693,
+    "date": "June 15, 2024",
+    "fightCardName": "UFC Fight Night: Perez vs. Taira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 694,
+    "date": "June 22, 2024",
+    "fightCardName": "UFC Fight Night: Whittaker vs. Aliskerov",
+    "location": "Riyadh, Riyadh, Saudi Arabia"
+  },
+  {
+    "fightCardID": 695,
+    "date": "June 29, 2024",
+    "fightCardName": "UFC 303: Pereira vs. Prochazka 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 696,
+    "date": "July 13, 2024",
+    "fightCardName": "UFC Fight Night: Namajunas vs. Cortez",
+    "location": "Denver, Colorado, USA"
+  },
+  {
+    "fightCardID": 697,
+    "date": "July 20, 2024",
+    "fightCardName": "UFC Fight Night: Lemos vs. Jandiroba",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 698,
+    "date": "July 27, 2024",
+    "fightCardName": "UFC 304: Edwards vs. Muhammad 2",
+    "location": "Manchester, England, United Kingdom"
+  },
+  {
+    "fightCardID": 699,
+    "date": "August 03, 2024",
+    "fightCardName": "UFC Fight Night: Sandhagen vs. Nurmagomedov",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 700,
+    "date": "August 10, 2024",
+    "fightCardName": "UFC Fight Night: Tybura vs. Spivac 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 701,
+    "date": "August 17, 2024",
+    "fightCardName": "UFC 305: Du Plessis vs. Adesanya",
+    "location": "Perth, Western Australia, Australia"
+  },
+  {
+    "fightCardID": 702,
+    "date": "August 24, 2024",
+    "fightCardName": "UFC Fight Night: Cannonier vs. Borralho",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 703,
+    "date": "September 07, 2024",
+    "fightCardName": "UFC Fight Night: Burns vs. Brady",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 704,
+    "date": "September 14, 2024",
+    "fightCardName": "UFC 306: Riyadh Season Noche UFC",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 705,
+    "date": "September 28, 2024",
+    "fightCardName": "UFC Fight Night: Moicano vs. Saint Denis",
+    "location": "Paris, Ile-de-France, France"
+  },
+  {
+    "fightCardID": 706,
+    "date": "October 05, 2024",
+    "fightCardName": "UFC 307: Pereira vs. Rountree Jr.",
+    "location": "Salt Lake City, Utah, USA"
+  },
+  {
+    "fightCardID": 707,
+    "date": "October 12, 2024",
+    "fightCardName": "UFC Fight Night: Royval vs. Taira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 708,
+    "date": "October 19, 2024",
+    "fightCardName": "UFC Fight Night: Hernandez vs. Pereira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 709,
+    "date": "October 26, 2024",
+    "fightCardName": "UFC 308: Topuria vs. Holloway",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 710,
+    "date": "November 02, 2024",
+    "fightCardName": "UFC Fight Night: Moreno vs. Albazi",
+    "location": "Edmonton, Alberta, Canada"
+  },
+  {
+    "fightCardID": 711,
+    "date": "November 09, 2024",
+    "fightCardName": "UFC Fight Night: Magny vs. Prates",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 712,
+    "date": "November 16, 2024",
+    "fightCardName": "UFC 309: Jones vs. Miocic",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 713,
+    "date": "November 23, 2024",
+    "fightCardName": "UFC Fight Night: Yan vs. Figueiredo",
+    "location": "Macau, China"
+  },
+  {
+    "fightCardID": 714,
+    "date": "December 07, 2024",
+    "fightCardName": "UFC 310: Pantoja vs. Asakura",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 715,
+    "date": "December 14, 2024",
+    "fightCardName": "UFC Fight Night: Covington vs. Buckley",
+    "location": "Tampa, Florida, USA"
+  },
+  {
+    "fightCardID": 716,
+    "date": "January 11, 2025",
+    "fightCardName": "UFC Fight Night: Dern vs. Ribas 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 717,
+    "date": "January 18, 2025",
+    "fightCardName": "UFC 311: Makhachev vs. Moicano",
+    "location": "Inglewood, California, USA"
+  },
+  {
+    "fightCardID": 718,
+    "date": "February 01, 2025",
+    "fightCardName": "UFC Fight Night: Adesanya vs. Imavov",
+    "location": "Riyadh, Riyadh, Saudi Arabia"
+  },
+  {
+    "fightCardID": 719,
+    "date": "February 08, 2025",
+    "fightCardName": "UFC 312: Du Plessis vs. Strickland 2",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 720,
+    "date": "February 15, 2025",
+    "fightCardName": "UFC Fight Night: Cannonier vs. Rodrigues",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 721,
+    "date": "February 22, 2025",
+    "fightCardName": "UFC Fight Night: Cejudo vs. Song",
+    "location": "Seattle, Washington, USA"
+  },
+  {
+    "fightCardID": 722,
+    "date": "March 01, 2025",
+    "fightCardName": "UFC Fight Night: Kape vs. Almabayev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 723,
+    "date": "March 08, 2025",
+    "fightCardName": "UFC 313: Pereira vs. Ankalaev",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 724,
+    "date": "March 15, 2025",
+    "fightCardName": "UFC Fight Night: Vettori vs. Dolidze 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 725,
+    "date": "March 22, 2025",
+    "fightCardName": "UFC Fight Night: Edwards vs. Brady",
+    "location": "London, England, United Kingdom"
+  },
+  {
+    "fightCardID": 726,
+    "date": "March 29, 2025",
+    "fightCardName": "UFC Fight Night: Moreno vs. Erceg",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 727,
+    "date": "April 05, 2025",
+    "fightCardName": "UFC Fight Night: Emmett vs. Murphy",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 728,
+    "date": "April 12, 2025",
+    "fightCardName": "UFC 314: Volkanovski vs. Lopes",
+    "location": "Miami, Florida, USA"
+  },
+  {
+    "fightCardID": 729,
+    "date": "April 26, 2025",
+    "fightCardName": "UFC Fight Night: Machado Garry vs. Prates",
+    "location": "Kansas City, Missouri, USA"
+  },
+  {
+    "fightCardID": 730,
+    "date": "May 03, 2025",
+    "fightCardName": "UFC Fight Night: Sandhagen vs. Figueiredo",
+    "location": "Des Moines, Iowa, USA"
+  },
+  {
+    "fightCardID": 731,
+    "date": "May 10, 2025",
+    "fightCardName": "UFC 315: Muhammad vs. Della Maddalena",
+    "location": "Montreal, Quebec, Canada"
+  },
+  {
+    "fightCardID": 732,
+    "date": "May 17, 2025",
+    "fightCardName": "UFC Fight Night: Burns vs. Morales",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 733,
+    "date": "May 31, 2025",
+    "fightCardName": "UFC Fight Night: Blanchfield vs. Barber",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 734,
+    "date": "June 07, 2025",
+    "fightCardName": "UFC 316: Dvalishvili vs. O\u0027Malley 2",
+    "location": "Newark, New Jersey, USA"
+  },
+  {
+    "fightCardID": 735,
+    "date": "June 14, 2025",
+    "fightCardName": "UFC Fight Night: Usman vs. Buckley",
+    "location": "Atlanta, Georgia, USA"
+  },
+  {
+    "fightCardID": 736,
+    "date": "June 21, 2025",
+    "fightCardName": "UFC Fight Night: Hill vs. Rountree Jr.",
+    "location": "Baku, Azerbaijan"
+  },
+  {
+    "fightCardID": 737,
+    "date": "June 28, 2025",
+    "fightCardName": "UFC 317: Topuria vs. Oliveira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 738,
+    "date": "July 12, 2025",
+    "fightCardName": "UFC Fight Night: Lewis vs. Teixeira",
+    "location": "Nashville, Tennessee, USA"
+  },
+  {
+    "fightCardID": 739,
+    "date": "July 19, 2025",
+    "fightCardName": "UFC 318: Holloway vs. Poirier 3",
+    "location": "New Orleans, Louisiana, USA"
+  },
+  {
+    "fightCardID": 740,
+    "date": "July 26, 2025",
+    "fightCardName": "UFC Fight Night: Whittaker vs. De Ridder",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 741,
+    "date": "August 02, 2025",
+    "fightCardName": "UFC Fight Night: Taira vs. Park",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 742,
+    "date": "August 09, 2025",
+    "fightCardName": "UFC Fight Night: Dolidze vs. Hernandez",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 743,
+    "date": "August 16, 2025",
+    "fightCardName": "UFC 319: Du Plessis vs. Chimaev",
+    "location": "Chicago, Illinois, USA"
+  },
+  {
+    "fightCardID": 744,
+    "date": "August 22, 2025",
+    "fightCardName": "UFC - Road to UFC 4.6",
+    "location": "Shanghai, Hebei, China"
+  },
+  {
+    "fightCardID": 745,
+    "date": "August 23, 2025",
+    "fightCardName": "UFC Fight Night: Walker vs. Zhang",
+    "location": "Shanghai, Hebei, China"
+  },
+  {
+    "fightCardID": 746,
+    "date": "September 06, 2025",
+    "fightCardName": "UFC Fight Night: Imavov vs. Borralho",
+    "location": "Paris, Ile-de-France, France"
+  },
+  {
+    "fightCardID": 747,
+    "date": "September 13, 2025",
+    "fightCardName": "UFC Fight Night: Lopes vs. Silva",
+    "location": "San Antonio, Texas, USA"
+  },
+  {
+    "fightCardID": 748,
+    "date": "September 27, 2025",
+    "fightCardName": "UFC Fight Night: Ulberg vs. Reyes",
+    "location": "Perth, Western Australia, Australia"
+  },
+  {
+    "fightCardID": 749,
+    "date": "October 04, 2025",
+    "fightCardName": "UFC 320: Ankalaev vs. Pereira 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 750,
+    "date": "October 11, 2025",
+    "fightCardName": "UFC Fight Night: Oliveira vs. Gamrot",
+    "location": "Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+    "fightCardID": 751,
+    "date": "October 18, 2025",
+    "fightCardName": "UFC Fight Night: De Ridder vs. Allen",
+    "location": "Vancouver, British Columbia, Canada"
+  },
+  {
+    "fightCardID": 752,
+    "date": "October 25, 2025",
+    "fightCardName": "UFC 321: Aspinall vs. Gane",
+    "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+  },
+  {
+    "fightCardID": 753,
+    "date": "November 01, 2025",
+    "fightCardName": "UFC Fight Night: Garcia vs. Onama",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 754,
+    "date": "November 08, 2025",
+    "fightCardName": "UFC Fight Night: Bonfim vs. Brown",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 755,
+    "date": "November 15, 2025",
+    "fightCardName": "UFC 322: Della Maddalena vs. Makhachev",
+    "location": "New York City, New York, USA"
+  },
+  {
+    "fightCardID": 756,
+    "date": "November 22, 2025",
+    "fightCardName": "UFC Fight Night: Tsarukyan vs. Hooker",
+    "location": "Doha, Qatar"
+  },
+  {
+    "fightCardID": 757,
+    "date": "December 06, 2025",
+    "fightCardName": "UFC 323: Dvalishvili vs. Yan 2",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 758,
+    "date": "December 13, 2025",
+    "fightCardName": "UFC Fight Night: Royval vs. Kape",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 759,
+    "date": "January 24, 2026",
+    "fightCardName": "UFC 324: Gaethje vs. Pimblett",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 760,
+    "date": "January 31, 2026",
+    "fightCardName": "UFC 325: Volkanovski vs. Lopes 2",
+    "location": "Sydney, New South Wales, Australia"
+  },
+  {
+    "fightCardID": 761,
+    "date": "February 07, 2026",
+    "fightCardName": "UFC Fight Night: Bautista vs. Oliveira",
+    "location": "Las Vegas, Nevada, USA"
+  },
+  {
+    "fightCardID": 762,
+    "date": "February 21, 2026",
+    "fightCardName": "UFC Fight Night: Strickland vs. Hernandez",
+    "location": "Houston, Texas, USA"
+  },
+  {
+    "fightCardID": 763,
+    "date": "February 28, 2026",
+    "fightCardName": "UFC Fight Night: Moreno vs. Kavanagh",
+    "location": "Mexico City, Distrito Federal, Mexico"
+  },
+  {
+    "fightCardID": 764,
+    "date": "March 07, 2026",
+    "fightCardName": "UFC 326: Holloway vs. Oliveira 2",
+    "location": "Las Vegas, Nevada, USA"
+  }
+]
